@@ -3,28 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BridgFunder London | Commercial &amp; Property Finance</title>
-  <meta name="description" content="Whole-of-market commercial and property finance specialists in London. Access 300+ specialist UK lenders for bridging, development, commercial mortgages, BTL, and asset finance." />
+  <title>BridgFunder London | Bespoke Commercial &amp; Property Finance</title>
+  <meta name="description" content="Private-client commercial and property finance advisory in London. Direct desk access to 300+ specialist UK lenders for bridging, development, commercial mortgages, BTL, and SME funding." />
 
   <!-- Brand icons & social sharing image -->
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="theme-color" content="#0B111A" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0A121E" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="BridgFunder London" />
-  <meta property="og:title" content="BridgFunder London | Commercial &amp; Property Finance" />
-  <meta property="og:description" content="Whole-of-market commercial and property finance specialists in London. Access 300+ specialist UK lenders." />
+  <meta property="og:title" content="BridgFunder London | Bespoke Commercial &amp; Property Finance" />
+  <meta property="og:description" content="Private-client commercial and property finance advisory in London. Direct desk access to 300+ specialist UK lenders." />
   <meta property="og:image" content="https://bridgfunderlondon.co.uk/images/og-image.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://bridgfunderlondon.co.uk/images/og-image.jpg" />
 
-  <!-- Modern 2026 Fintech & Commercial Typography: Space Grotesk & Inter -->
+  <!-- Distinguished Architectural & Editorial Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -33,34 +29,34 @@
       theme: {
         extend: {
           colors: {
-            obsidian: '#0B111A',
-            slateDeep: '#121B28',
-            steelCard: '#172232',
-            cloud: '#F6F7F9',
+            obsidian: '#0A121E',
+            slateDeep: '#101B2B',
+            steelCard: '#162336',
+            alabaster: '#F8F7F4',
+            parchment: '#F0EDE6',
             chalk: '#FFFFFF',
-            charcoal: '#111827',
-            ash: '#4B5563',
-            amberGold: '#D99B26',
-            amberHover: '#B87F14',
-            lineLight: '#E5E7EB',
-            lineDark: '#243247'
+            ink: '#0F172A',
+            stone: '#475569',
+            gold: '#C9962C',
+            goldBright: '#E0AE42',
+            goldDark: '#9E7217',
+            borderWarm: '#E4DFD5',
+            borderDark: '#1E2D42'
           },
           fontFamily: {
-            display: ['"Space Grotesk"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-            sans: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
           }
         }
       }
     };
-  </script>
 
-  <!-- Early Image Fallback Handler -->
-  <script>
     window.handleLogoFallback = function(imgEl) {
       if (!imgEl) return;
       if (!imgEl.dataset.retriedLocal) {
         imgEl.dataset.retriedLocal = '1';
-        imgEl.src = '/images/bridgfunder-logo.png';
+        imgEl.src = './images/bridgfunder-logo.png';
         return;
       }
       imgEl.style.display = 'none';
@@ -78,30 +74,24 @@
       html { scroll-behavior: auto; }
     }
     body {
-      background-color: #F6F7F9;
-      color: #111827;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      background-color: #F8F7F4;
+      color: #0F172A;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
 
-    .font-display-serif {
-      font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
-      letter-spacing: -0.03em;
-      font-weight: 700;
+    /* Editorial serif display */
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.02em;
     }
 
-    .tabular-nums {
-      font-variant-numeric: tabular-nums;
-    }
-
-    /* Subtle architectural grid background for hero */
-    .city-grid-bg {
-      background-color: #0B111A;
+    /* Subtle architectural hairline grid */
+    .architectural-grid {
       background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-      background-size: 44px 44px;
+        linear-gradient(to right, rgba(201, 150, 44, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(201, 150, 44, 0.06) 1px, transparent 1px);
+      background-size: 64px 64px;
     }
 
     /* Hero background video */
@@ -115,186 +105,147 @@
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      background: #0B111A url('/images/hero-poster.jpg') center / cover no-repeat;
+      background: #0A121E url('./images/hero-poster.jpg') center / cover no-repeat;
     }
     .hero-bg-video {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      filter: brightness(0.75) saturate(0.9);
-      transform: scale(1.04);
+      filter: brightness(0.68) contrast(1.06) saturate(0.85);
+      transform: scale(1.03);
     }
     .hero-bg-tint {
       position: absolute;
       inset: 0;
       background:
-        linear-gradient(90deg, rgba(11, 17, 26, 0.9) 0%, rgba(11, 17, 26, 0.72) 40%, rgba(11, 17, 26, 0.4) 72%, rgba(11, 17, 26, 0.55) 100%),
-        linear-gradient(to top, rgba(11, 17, 26, 0.9) 0%, rgba(11, 17, 26, 0) 35%);
-    }
-    .hero-bg-grid {
-      position: absolute;
-      inset: 0;
-      background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-      background-size: 44px 44px;
-    }
-    .hero-video-section h1,
-    .hero-video-section p {
-      text-shadow: 0 2px 18px rgba(11, 17, 26, 0.55);
-    }
-    @media (max-width: 1023px) {
-      .hero-bg-tint {
-        background: linear-gradient(to bottom, rgba(11, 17, 26, 0.8) 0%, rgba(11, 17, 26, 0.7) 60%, rgba(11, 17, 26, 0.88) 100%);
-      }
+        linear-gradient(100deg, rgba(10, 18, 30, 0.94) 0%, rgba(10, 18, 30, 0.80) 48%, rgba(10, 18, 30, 0.52) 100%),
+        linear-gradient(to top, rgba(10, 18, 30, 0.95) 0%, rgba(10, 18, 30, 0) 32%);
     }
     @media (prefers-reduced-motion: reduce) {
       .hero-bg-video { display: none; }
     }
 
-    .service-card {
+    /* Bespoke facility tab & card styling */
+    .facility-tab {
+      border: 1px solid #E4DFD5;
       background-color: #FFFFFF;
-      border: 1px solid #E5E7EB;
-      border-radius: 14px;
-      transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+      transition: all 0.22s ease;
+    }
+    .facility-tab:hover {
+      border-color: #C9962C;
+      transform: translateY(-2px);
+    }
+    .facility-tab.active {
+      background-color: #0A121E;
+      border-color: #0A121E;
+      color: #FFFFFF;
+      box-shadow: 0 18px 34px -14px rgba(10, 18, 30, 0.35);
+    }
+    .facility-tab.active .tab-kicker {
+      color: #E0AE42;
+    }
+    .facility-tab.active .tab-sub {
+      color: #CBD5E1;
     }
 
-    .service-card:hover {
-      transform: translateY(-3px);
-      border-color: #D99B26;
-      box-shadow: 0 20px 35px -15px rgba(11, 17, 26, 0.12);
+    .editorial-card {
+      background-color: #FFFFFF;
+      border: 1px solid #E4DFD5;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
-
-    .view-panel {
-      animation: panelFade 0.3s ease-out both;
-    }
-
-    @keyframes panelFade {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
+    .editorial-card:hover {
+      border-color: #C9962C;
+      box-shadow: 0 22px 40px -18px rgba(10, 18, 30, 0.14);
     }
 
     .modal-overlay {
-      background-color: rgba(11, 17, 26, 0.72);
-      backdrop-filter: blur(5px);
+      background-color: rgba(10, 18, 30, 0.78);
+      backdrop-filter: blur(6px);
     }
-    /* Honeypot off-screen trap */
-    .bf-hp { position: absolute !important; left: -10000px !important; top: auto !important; width: 1px !important; height: 1px !important; overflow: hidden !important; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+
+    .bf-hp {
+      position: absolute !important;
+      left: -10000px !important;
+      width: 1px !important;
+      height: 1px !important;
+      overflow: hidden !important;
+    }
   </style>
 </head>
-<body class="selection:bg-amberGold selection:text-obsidian">
+<body class="selection:bg-gold selection:text-obsidian">
 
-  <!-- Regulatory & Market Credential Strip -->
-  <div class="bg-obsidian text-slate-300 text-[11px] border-b border-lineDark">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 tracking-wider uppercase font-medium">
-        <span class="inline-flex items-center gap-1.5 text-amberGold font-semibold">
-          <span class="w-1.5 h-1.5 rounded-full bg-amberGold"></span>
-          FCA Appointed Representative (FRN 1051038)
+  <!-- Top Direct Desk Bar -->
+  <div class="bg-obsidian text-slate-300 text-[11px] border-b border-borderDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[10px] uppercase tracking-[0.16em]">
+        <span class="inline-flex items-center gap-1.5 text-goldBright font-medium">
+          <span class="w-1.5 h-1.5 rounded-full bg-goldBright"></span>
+          FCA Appointed Representative · FRN 1051038
         </span>
-        <span class="hidden sm:inline text-slate-600">•</span>
-        <span class="hidden sm:inline">Whole of Market Access</span>
-        <span class="hidden md:inline text-slate-600">•</span>
-        <span class="hidden md:inline">300+ Specialist UK Lenders</span>
+        <span class="hidden md:inline text-slate-600">/</span>
+        <span class="hidden md:inline text-slate-400">NACFB &amp; FIBA Member</span>
+        <span class="hidden lg:inline text-slate-600">/</span>
+        <span class="hidden lg:inline text-slate-400">300+ Specialist UK Lenders</span>
       </div>
-      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-        <a href="tel:+442035356406" class="text-white hover:text-amberGold font-semibold transition-colors">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
+        <a href="tel:+442035356406" class="text-white hover:text-goldBright font-semibold transition-colors">
           +44 (0)20 3535 6406
         </a>
         <span class="text-slate-600">|</span>
-        <a href="mailto:contact@bridgfunderlondon.co.uk" class="hover:text-amberGold transition-colors inline">
+        <a href="mailto:contact@bridgfunderlondon.co.uk" class="hover:text-goldBright transition-colors">
           contact@bridgfunderlondon.co.uk
         </a>
       </div>
     </div>
   </div>
 
-  <!-- Main Sticky Header -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-lineLight">
+  <!-- Sticky Single-Page Navigation -->
+  <header class="sticky top-0 z-40 bg-alabaster/95 backdrop-blur-md border-b border-borderWarm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
 
-      <!-- Brand Mark -->
-      <button type="button" onclick="navigateTo('home')" class="flex items-center gap-3.5 text-left group shrink-0">
-        <div class="w-14 h-14 rounded-full overflow-hidden flex items-center justify-center shrink-0 bg-transparent">
+      <!-- Brand Identity -->
+      <a href="#top" class="flex items-center gap-3.5 text-left group shrink-0">
+        <div class="w-12 h-12 rounded-full overflow-hidden flex items-center justify-center shrink-0 ring-1 ring-gold/40 bg-obsidian">
           <img
             src="https://raw.githubusercontent.com/henryromanenko-creator/site-assets/main/Logo.png"
             alt="BridgFunder London Logo"
             class="bf-logo-img w-full h-full object-contain"
             onerror="handleLogoFallback(this)"
           />
-          <div class="bf-logo-fallback hidden w-full h-full rounded-full bg-obsidian border border-amberGold/50 items-center justify-center shadow-sm">
-            <svg class="w-5 h-5 text-amberGold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M4 21V9l8-5 8 5v12M9 21v-6h6v6" />
-            </svg>
+          <div class="bf-logo-fallback hidden w-full h-full items-center justify-center text-goldBright font-serif font-bold text-lg">
+            BF
           </div>
         </div>
         <div>
-          <div class="text-lg font-bold tracking-tight text-obsidian leading-none group-hover:text-amberHover transition-colors">
-            BridgFunder <span class="font-normal text-ash">London</span>
+          <div class="font-serif text-2xl font-bold tracking-tight text-obsidian leading-none group-hover:text-goldDark transition-colors">
+            BridgFunder <span class="italic font-semibold text-stone">London</span>
           </div>
-          <div class="text-[10px] uppercase tracking-[0.18em] text-ash mt-1">
+          <div class="font-mono text-[9px] uppercase tracking-[0.22em] text-stone mt-1">
             Commercial &amp; Property Finance
           </div>
         </div>
-      </button>
+      </a>
 
-      <!-- Desktop Navigation -->
-      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-charcoal">
-        <button type="button" onclick="navigateTo('home')" data-nav="home" class="nav-link hover:text-amberHover transition-colors">Home</button>
-
-        <!-- Services Dropdown -->
-        <div class="relative group">
-          <button type="button" class="inline-flex items-center gap-1.5 py-2 hover:text-amberHover transition-colors">
-            <span>Services</span>
-            <svg class="w-4 h-4 text-ash group-hover:text-amberHover transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-            </svg>
-          </button>
-          <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-150 absolute left-0 top-full pt-2 w-72 z-50">
-            <div class="bg-white rounded-xl border border-lineLight shadow-xl p-2 space-y-0.5">
-              <button type="button" onclick="navigateTo('bridging')" class="w-full text-left px-3.5 py-2.5 rounded-lg hover:bg-cloud transition-colors">
-                <div class="text-sm font-semibold text-obsidian">Bridging Finance</div>
-                <div class="text-xs text-ash">Auction, chain-break &amp; heavy refurb</div>
-              </button>
-              <button type="button" onclick="navigateTo('development')" class="w-full text-left px-3.5 py-2.5 rounded-lg hover:bg-cloud transition-colors">
-                <div class="text-sm font-semibold text-obsidian">Development Finance</div>
-                <div class="text-xs text-ash">Ground-up builds &amp; staged drawdowns</div>
-              </button>
-              <button type="button" onclick="navigateTo('commercial')" class="w-full text-left px-3.5 py-2.5 rounded-lg hover:bg-cloud transition-colors">
-                <div class="text-sm font-semibold text-obsidian">Commercial Mortgages</div>
-                <div class="text-xs text-ash">Owner-occupier &amp; commercial investment</div>
-              </button>
-              <button type="button" onclick="navigateTo('btl')" class="w-full text-left px-3.5 py-2.5 rounded-lg hover:bg-cloud transition-colors">
-                <div class="text-sm font-semibold text-obsidian">Buy-to-Let &amp; Portfolio</div>
-                <div class="text-xs text-ash">SPVs, HMOs, MUFBs &amp; portfolio refinance</div>
-              </button>
-              <button type="button" onclick="navigateTo('asset')" class="w-full text-left px-3.5 py-2.5 rounded-lg hover:bg-cloud transition-colors">
-                <div class="text-sm font-semibold text-obsidian">Asset &amp; Invoice Finance</div>
-                <div class="text-xs text-ash">Equipment leasing &amp; working capital</div>
-              </button>
-              <button type="button" onclick="navigateTo('refinance')" class="w-full text-left px-3.5 py-2.5 rounded-lg hover:bg-cloud transition-colors">
-                <div class="text-sm font-semibold text-obsidian">Bridge Refinance &amp; Exit</div>
-                <div class="text-xs text-ash">Term exits &amp; development exit facilities</div>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <button type="button" onclick="navigateTo('cases')" data-nav="cases" class="nav-link hover:text-amberHover transition-colors">Case Studies</button>
-        <button type="button" onclick="navigateTo('guides')" data-nav="guides" class="nav-link hover:text-amberHover transition-colors">SME &amp; Funding Guides</button>
-        <button type="button" onclick="navigateTo('about')" data-nav="about" class="nav-link hover:text-amberHover transition-colors">About &amp; Compliance</button>
-        <a href="form.html" class="nav-link hover:text-amberHover transition-colors">Funding Form</a>
+      <!-- Clean One-Page Anchor Navigation -->
+      <nav class="hidden lg:flex items-center gap-7 text-xs uppercase tracking-[0.14em] font-semibold text-ink">
+        <a href="#facilities" class="hover:text-goldDark transition-colors">Facilities</a>
+        <a href="#briefing" class="hover:text-goldDark transition-colors">Why Us</a>
+        <a href="#sectors" class="hover:text-goldDark transition-colors">Clients</a>
+        <a href="#transactions" class="hover:text-goldDark transition-colors">Transactions</a>
+        <a href="#process" class="hover:text-goldDark transition-colors">Process</a>
+        <a href="#governance" class="hover:text-goldDark transition-colors">Governance</a>
+        <a href="./form.html" class="text-goldDark hover:underline">Full Form</a>
       </nav>
 
-      <!-- Header Actions -->
+      <!-- Desktop CTA -->
       <div class="hidden sm:flex items-center gap-3">
-        <button
-          type="button"
-          onclick="openEnquiryModal('General Funding Enquiry')"
-          class="px-5 py-2.5 rounded-lg bg-amberGold hover:bg-amberHover text-obsidian text-xs uppercase tracking-[0.12em] font-bold transition-colors shadow-sm"
+        <a
+          href="#enquire"
+          onclick="presetFacility('General Funding Enquiry')"
+          class="px-5 py-2.5 rounded-lg bg-obsidian hover:bg-slateDeep text-goldBright border border-gold/40 text-xs uppercase tracking-[0.14em] font-semibold transition-colors shadow-sm"
         >
-          Start Funding Enquiry
-        </button>
+          Discuss a Deal
+        </a>
       </div>
 
       <!-- Mobile Menu Toggle -->
@@ -302,7 +253,7 @@
         type="button"
         onclick="toggleMobileDrawer()"
         aria-label="Toggle Menu"
-        class="lg:hidden p-2.5 rounded-lg border border-lineLight text-obsidian hover:bg-cloud"
+        class="lg:hidden p-2.5 rounded-lg border border-borderWarm bg-white text-obsidian"
       >
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -311,755 +262,736 @@
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobileDrawer" class="hidden lg:hidden bg-white border-t border-lineLight px-4 py-5 space-y-2 max-h-[82vh] overflow-y-auto">
-      <button type="button" onclick="navigateTo('home'); toggleMobileDrawer()" class="block w-full text-left py-2 text-sm font-semibold text-obsidian">Home</button>
-      <div class="pt-1 pb-2 border-y border-lineLight space-y-1">
-        <div class="text-[10px] uppercase tracking-widest text-ash font-semibold py-1">Finance Facilities</div>
-        <button type="button" onclick="navigateTo('bridging'); toggleMobileDrawer()" class="block w-full text-left py-1.5 pl-2 text-sm text-charcoal">Bridging Finance</button>
-        <button type="button" onclick="navigateTo('development'); toggleMobileDrawer()" class="block w-full text-left py-1.5 pl-2 text-sm text-charcoal">Development Finance</button>
-        <button type="button" onclick="navigateTo('commercial'); toggleMobileDrawer()" class="block w-full text-left py-1.5 pl-2 text-sm text-charcoal">Commercial Mortgages</button>
-        <button type="button" onclick="navigateTo('btl'); toggleMobileDrawer()" class="block w-full text-left py-1.5 pl-2 text-sm text-charcoal">Buy-to-Let &amp; Portfolio</button>
-        <button type="button" onclick="navigateTo('asset'); toggleMobileDrawer()" class="block w-full text-left py-1.5 pl-2 text-sm text-charcoal">Asset &amp; Invoice Finance</button>
-        <button type="button" onclick="navigateTo('refinance'); toggleMobileDrawer()" class="block w-full text-left py-1.5 pl-2 text-sm text-charcoal">Bridge Refinance &amp; Exit</button>
-      </div>
-      <button type="button" onclick="navigateTo('cases'); toggleMobileDrawer()" class="block w-full text-left py-2 text-sm font-semibold text-obsidian">Case Studies</button>
-      <button type="button" onclick="navigateTo('guides'); toggleMobileDrawer()" class="block w-full text-left py-2 text-sm font-semibold text-obsidian">SME &amp; Funding Guides</button>
-      <button type="button" onclick="navigateTo('about'); toggleMobileDrawer()" class="block w-full text-left py-2 text-sm font-semibold text-obsidian">About &amp; Compliance</button>
-      <a href="form.html" class="block w-full text-left py-2 text-sm font-semibold text-obsidian">Full Funding Assessment Form</a>
-      <div class="pt-3 flex flex-col gap-2">
-        <button
-          type="button"
-          onclick="toggleMobileDrawer(); openEnquiryModal('General Funding Enquiry')"
-          class="w-full py-3 rounded-lg bg-amberGold text-obsidian text-xs uppercase tracking-widest font-bold"
+    <div id="mobileDrawer" class="hidden lg:hidden bg-white border-t border-borderWarm px-4 py-5 space-y-2.5">
+      <a href="#facilities" onclick="toggleMobileDrawer()" class="block py-1.5 text-sm font-semibold text-obsidian">Finance Facilities</a>
+      <a href="#briefing" onclick="toggleMobileDrawer()" class="block py-1.5 text-sm font-semibold text-obsidian">Direct vs Whole-of-Market</a>
+      <a href="#sectors" onclick="toggleMobileDrawer()" class="block py-1.5 text-sm font-semibold text-obsidian">Client Sectors</a>
+      <a href="#transactions" onclick="toggleMobileDrawer()" class="block py-1.5 text-sm font-semibold text-obsidian">Representative Transactions</a>
+      <a href="#process" onclick="toggleMobileDrawer()" class="block py-1.5 text-sm font-semibold text-obsidian">How We Execute</a>
+      <a href="#governance" onclick="toggleMobileDrawer()" class="block py-1.5 text-sm font-semibold text-obsidian">About &amp; Governance</a>
+      <a href="./form.html" class="block py-1.5 text-sm font-semibold text-goldDark">Standalone Enquiry Form →</a>
+      <div class="pt-2">
+        <a
+          href="#enquire"
+          onclick="toggleMobileDrawer(); presetFacility('General Funding Enquiry')"
+          class="block w-full text-center py-3 rounded-lg bg-obsidian text-goldBright text-xs uppercase tracking-widest font-bold"
         >
           Start Funding Enquiry
-        </button>
+        </a>
       </div>
     </div>
   </header>
 
   <!-- ===================================================================== -->
-  <!-- VIEW 1: HOME PAGE (Background-video hero + Broker Briefing video)    -->
+  <!-- HERO SECTION — Editorial Luxury + Architectural Precision             -->
   <!-- ===================================================================== -->
-  <div id="view-home" class="view-panel">
+  <section id="top" class="hero-video-section bg-obsidian text-white border-b border-borderDark">
+    <div class="hero-bg-media" aria-hidden="true">
+      <video
+        id="heroBgVideo"
+        class="hero-bg-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        poster="./images/hero-poster.jpg"
+      >
+        <source src="https://raw.githubusercontent.com/henryromanenko-creator/site-assets/main/hero-background.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-bg-tint"></div>
+      <div class="absolute inset-0 architectural-grid"></div>
+    </div>
 
-    <!-- Main Hero Section (background video behind headline and buttons) -->
-    <section class="hero-video-section city-grid-bg text-white border-b border-lineDark">
-      <!-- Background video (muted, decorative) with dark tint so text stays readable -->
-      <div class="hero-bg-media" aria-hidden="true">
-        <video
-          id="heroBgVideo"
-          class="hero-bg-video"
-          autoplay
-          muted
-          loop
-          playsinline
-          preload="auto"
-          poster="/images/hero-poster.jpg"
-        >
-          <source src="https://raw.githubusercontent.com/henryromanenko-creator/site-assets/main/hero-background.mp4" type="video/mp4" />
-        </video>
-        <div class="hero-bg-tint"></div>
-        <div class="hero-bg-grid"></div>
-      </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
 
-      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32 lg:min-h-[640px] flex items-center">
-        <div class="w-full">
-
-          <!-- Positioning & Direct Actions -->
-          <div class="max-w-2xl space-y-6">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-steelCard border border-amberGold/40 text-amberGold text-xs font-semibold tracking-wide">
-              <span>Whole of Market Access · 300+ UK Lenders</span>
-            </div>
-
-            <h1 class="font-display-serif text-4xl sm:text-6xl lg:text-7xl leading-[1.02] tracking-tight text-white">
-              Specialist Finance. <br />
-              <span class="text-amberGold">Built on Results.</span>
-            </h1>
-
-            <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
-              We bypass high-street delays to structure commercial property and business funding across London and the UK—connecting developers, portfolio landlords, and trading SMEs with over 300 specialist lenders.
-            </p>
-
-            <div class="flex flex-wrap items-center gap-4 pt-2">
-              <button
-                type="button"
-                onclick="openEnquiryModal('Initial Funding Assessment')"
-                class="px-6 py-3.5 rounded-xl bg-amberGold hover:bg-amberHover text-obsidian text-sm font-bold tracking-wide transition-colors shadow-lg"
-              >
-                Start Funding Enquiry
-              </button>
-              <button
-                type="button"
-                onclick="navigateTo('cases')"
-                class="px-6 py-3.5 rounded-xl bg-steelCard hover:bg-slateDeep border border-lineDark text-white text-sm font-semibold transition-colors"
-              >
-                View Recent Deals
-              </button>
-              <a
-                href="#broker-video"
-                class="inline-flex items-center gap-2.5 text-sm font-semibold text-white hover:text-amberGold transition-colors"
-              >
-                <span class="w-9 h-9 rounded-full border border-amberGold/60 text-amberGold flex items-center justify-center">
-                  <svg class="w-3.5 h-3.5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.04-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14z"/></svg>
-                </span>
-                Watch: Broker vs Direct Lender
-              </a>
-            </div>
-
-            <!-- Key Lending Parameters -->
-            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-lineDark tabular-nums">
-              <div>
-                <div class="font-display-serif text-2xl sm:text-3xl text-amberGold">Up to 75%</div>
-                <div class="text-xs text-slate-400 mt-0.5">Max Bridging LTV*</div>
-              </div>
-              <div>
-                <div class="font-display-serif text-2xl sm:text-3xl text-white">10 Days</div>
-                <div class="text-xs text-slate-400 mt-0.5">Auction Completion*</div>
-              </div>
-              <div>
-                <div class="font-display-serif text-2xl sm:text-3xl text-white">1–7 Years</div>
-                <div class="text-xs text-slate-400 mt-0.5">Asset Finance Terms</div>
-              </div>
-            </div>
-
-            <!-- Direct Contact Strip -->
-            <div class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-2 text-xs sm:text-sm text-slate-200">
-              <a href="tel:+442035356406" class="inline-flex items-center gap-2 hover:text-amberGold transition-colors font-semibold">
-                <span class="text-amberGold">Tel:</span> +44 (0)20 3535 6406
-              </a>
-              <span class="text-slate-600 hidden sm:inline">|</span>
-              <a href="mailto:contact@bridgfunderlondon.co.uk" class="inline-flex items-center gap-2 hover:text-amberGold transition-colors font-semibold">
-                <span class="text-amberGold">Email:</span> contact@bridgfunderlondon.co.uk
-              </a>
-            </div>
-
-            <p class="text-[11px] text-slate-400">
-              *Subject to status, valuation, underwriting, and lender criteria. Finance arranged through our panel of 300+ specialist UK lenders.
-            </p>
+        <!-- Left Editorial Headline -->
+        <div class="lg:col-span-8 space-y-7">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-steelCard/90 border border-gold/40 text-goldBright font-mono text-[11px] uppercase tracking-[0.16em]">
+            <span>London &amp; UK Whole-of-Market Desk · 300+ Lenders</span>
           </div>
 
-        </div>
-      </div>
-    </section>
+          <h1 class="font-editorial text-5xl sm:text-6xl lg:text-[74px] font-bold leading-[0.98] text-white">
+            Structured Property &amp; <br class="hidden sm:inline" />
+            Commercial Finance, <br />
+            <span class="italic font-semibold text-goldBright">Executed Without Delay.</span>
+          </h1>
 
-    <!-- Broker Briefing Video (YouTube: "Broker vs Direct Lender") -->
-    <section id="broker-video" class="scroll-mt-24 py-16 sm:py-20 border-b border-lineLight">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-
-          <!-- Copy -->
-          <div class="lg:col-span-5 space-y-5 order-2 lg:order-1">
-            <div class="text-xs uppercase tracking-[0.2em] text-amberHover font-bold">Broker Briefing · Video</div>
-            <h2 class="font-display-serif text-4xl sm:text-5xl text-obsidian leading-[1.05]">
-              Broker vs Direct Lender
-            </h2>
-            <p class="text-sm sm:text-base text-ash leading-relaxed">
-              The truth about property finance today. Why going to a single bank can cost you weeks, and how whole-of-market sourcing protects your timeline, valuation and exit terms.
-            </p>
-
-            <ul class="space-y-3 text-sm text-charcoal">
-              <li class="flex gap-3">
-                <span class="mt-0.5 w-5 h-5 shrink-0 rounded-full bg-obsidian text-amberGold flex items-center justify-center text-[11px] font-bold">✓</span>
-                <span>One bank means one set of criteria, one valuation panel and one appetite threshold.</span>
-              </li>
-              <li class="flex gap-3">
-                <span class="mt-0.5 w-5 h-5 shrink-0 rounded-full bg-obsidian text-amberGold flex items-center justify-center text-[11px] font-bold">✓</span>
-                <span>We package your deal upfront and match it to underwriters across 300+ UK lenders.</span>
-              </li>
-              <li class="flex gap-3">
-                <span class="mt-0.5 w-5 h-5 shrink-0 rounded-full bg-obsidian text-amberGold flex items-center justify-center text-[11px] font-bold">✓</span>
-                <span>All fees and commission disclosed transparently before you commit.</span>
-              </li>
-            </ul>
-
-            <div class="flex flex-wrap items-center gap-3 pt-2">
-              <button
-                type="button"
-                onclick="openEnquiryModal('Free Funding Assessment')"
-                class="px-5 py-3 rounded-xl bg-amberGold hover:bg-amberHover text-obsidian text-sm font-bold tracking-wide transition-colors shadow-sm"
-              >
-                Request Free Assessment
-              </button>
-              <button
-                type="button"
-                onclick="openBriefingModal()"
-                class="px-5 py-3 rounded-xl bg-white hover:bg-cloud border border-lineLight text-obsidian text-sm font-semibold transition-colors"
-              >
-                Read Full Guide
-              </button>
-            </div>
-            <p class="text-[11px] text-ash">No upfront broker assessment fee · Transparent terms disclosed before commitment</p>
-          </div>
-
-          <!-- Video -->
-          <div class="lg:col-span-7 order-1 lg:order-2">
-            <div class="rounded-2xl bg-obsidian p-2.5 sm:p-3 shadow-[0_30px_60px_-25px_rgba(11,17,26,0.45)] ring-1 ring-obsidian/10">
-              <div id="briefingVideo" class="relative rounded-xl overflow-hidden bg-obsidian aspect-video group">
-                <button
-                  type="button"
-                  onclick="playBriefingVideo()"
-                  aria-label="Play video: Broker vs Direct Lender – The Truth About Property Finance"
-                  class="absolute inset-0 w-full h-full text-left cursor-pointer"
-                >
-                  <img
-                    src="https://i.ytimg.com/vi/wciT16gyKOs/maxresdefault.jpg"
-                    alt=""
-                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                    loading="lazy"
-                  />
-                  <span class="absolute inset-0 bg-gradient-to-t from-obsidian/70 via-obsidian/10 to-obsidian/20"></span>
-
-                  <!-- Logo badge -->
-                  <span class="absolute top-4 left-4 flex items-center gap-2.5 bg-obsidian/80 backdrop-blur-sm px-2.5 py-1.5 rounded-full border border-amberGold/40">
-                    <img src="https://raw.githubusercontent.com/henryromanenko-creator/site-assets/main/Logo.png" alt="" class="w-7 h-7 object-contain rounded-full" />
-                    <span class="text-amberGold text-[10px] uppercase tracking-[0.16em] font-semibold pr-1">BridgFunder London</span>
-                  </span>
-
-                  <!-- Play button -->
-                  <span class="absolute inset-0 flex items-center justify-center pointer-events-none">
-                    <span class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-amberGold group-hover:bg-amberHover text-obsidian flex items-center justify-center shadow-2xl ring-8 ring-amberGold/25 transition-all group-hover:scale-105">
-                      <svg class="w-7 h-7 sm:w-8 sm:h-8 ml-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.04-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14z"/></svg>
-                    </span>
-                  </span>
-
-                  <span class="absolute bottom-4 left-4 text-white text-xs font-semibold tracking-wide">▶ Watch on this page</span>
-                </button>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Who We Partner With -->
-    <section class="py-16 sm:py-20 border-b border-lineLight bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl">
-          <div class="text-xs uppercase tracking-[0.2em] text-amberHover font-bold">Client Sectors</div>
-          <h2 class="font-display-serif text-4xl sm:text-5xl text-obsidian mt-2">
-            Who We Partner With
-          </h2>
-          <p class="mt-3 text-sm sm:text-base text-ash leading-relaxed">
-            We structure commercial and unregulated property facilities for corporate entities, SPVs, and experienced operators across England &amp; Wales.
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl font-normal">
+            When high-street banks move too slowly or miss the commercial reality of a transaction, BridgFunder London structures and places your facility directly with decision-makers across 300+ UK specialist lenders.
           </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <a
+              href="#enquire"
+              onclick="presetFacility('General Funding Enquiry')"
+              class="px-7 py-4 rounded-xl bg-gold hover:bg-goldBright text-obsidian text-xs uppercase tracking-[0.16em] font-bold transition-colors shadow-xl"
+            >
+              Request Indicative Terms
+            </a>
+            <a
+              href="#facilities"
+              class="px-6 py-4 rounded-xl bg-white/10 hover:bg-white/15 backdrop-blur-sm border border-white/20 text-white text-xs uppercase tracking-[0.16em] font-semibold transition-colors"
+            >
+              Explore 6 Core Facilities
+            </a>
+            <a
+              href="#briefing"
+              class="inline-flex items-center gap-2.5 text-sm font-medium text-slate-200 hover:text-goldBright transition-colors pl-1"
+            >
+              <span class="w-9 h-9 rounded-full border border-gold/60 text-goldBright flex items-center justify-center">
+                <svg class="w-3.5 h-3.5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.04-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14z"/></svg>
+              </span>
+              Watch Briefing
+            </a>
+          </div>
+
+          <!-- Direct Contact Row -->
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-3 text-xs sm:text-sm text-slate-200">
+            <a href="tel:+442035356406" class="inline-flex items-center gap-2 hover:text-goldBright transition-colors font-semibold">
+              <span class="font-mono text-goldBright uppercase text-xs">Direct Desk:</span> +44 (0)20 3535 6406
+            </a>
+            <span class="text-slate-600 hidden sm:inline">|</span>
+            <a href="mailto:contact@bridgfunderlondon.co.uk" class="inline-flex items-center gap-2 hover:text-goldBright transition-colors font-semibold">
+              <span class="font-mono text-goldBright uppercase text-xs">Email:</span> contact@bridgfunderlondon.co.uk
+            </a>
+          </div>
         </div>
 
-        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="service-card p-7 flex flex-col justify-between">
-            <div>
-              <div class="w-11 h-11 rounded-xl bg-obsidian text-amberGold flex items-center justify-center font-bold text-sm">01</div>
-              <h3 class="text-xl font-bold text-obsidian mt-5">Property Developers</h3>
-              <p class="mt-2.5 text-sm text-ash leading-relaxed">
-                High-leverage bridging, heavy refurbishment, and ground-up development finance with staged drawdowns to keep sites moving on schedule.
-              </p>
+        <!-- Right Architectural Key Figures Card -->
+        <div class="lg:col-span-4">
+          <div class="rounded-2xl bg-slateDeep/90 backdrop-blur-md border border-gold/30 p-7 space-y-6 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-borderDark pb-4">
+              <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-goldBright">Desk Benchmarks</span>
+              <span class="font-mono text-[10px] text-slate-400">UK &amp; London</span>
             </div>
-            <button type="button" onclick="navigateTo('development')" class="mt-6 text-xs uppercase tracking-widest font-bold text-obsidian hover:text-amberHover inline-flex items-center gap-1.5">
-              Explore Development Finance <span>→</span>
-            </button>
+
+            <div class="space-y-5">
+              <div>
+                <div class="font-editorial text-4xl font-bold text-white">Up to 75% <span class="text-goldBright text-2xl italic">LTV</span></div>
+                <div class="text-xs text-slate-400 mt-0.5">Short-term bridging &amp; commercial acquisition*</div>
+              </div>
+              <div class="border-t border-borderDark pt-4">
+                <div class="font-editorial text-4xl font-bold text-white">10 Working Days</div>
+                <div class="text-xs text-slate-400 mt-0.5">Target auction completion on clean title*</div>
+              </div>
+              <div class="border-t border-borderDark pt-4">
+                <div class="font-editorial text-4xl font-bold text-white">£50k – £25m+</div>
+                <div class="text-xs text-slate-400 mt-0.5">Facility sizes across property &amp; trading SMEs</div>
+              </div>
+            </div>
+
+            <p class="text-[11px] text-slate-400 leading-relaxed pt-2 border-t border-borderDark">
+              *Subject to status, security valuation, underwriting, and lender criteria. Arranged through our panel of 300+ specialist UK lenders.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE FACILITIES EXPLORER (Replaces Broken Multi-Page Links)    -->
+  <!-- ===================================================================== -->
+  <section id="facilities" class="scroll-mt-24 py-20 sm:py-24 border-b border-borderWarm bg-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-12 border-b border-borderWarm">
+        <div class="max-w-2xl">
+          <div class="font-mono text-xs uppercase tracking-[0.22em] text-goldDark font-semibold">01 / Core Funding Lines</div>
+          <h2 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-bold text-obsidian mt-2 leading-[1.04]">
+            Six Specialist Facilities, <span class="italic font-semibold text-stone">Tailored to Your Asset.</span>
+          </h2>
+        </div>
+        <p class="text-sm text-stone max-w-md leading-relaxed">
+          Select any facility below to inspect typical leverage, term lengths, use cases, and the exact underwriting checklist we prepare for credit approval.
+        </p>
+      </div>
+
+      <!-- 6 Interactive Facility Selector Tabs -->
+      <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" id="facilityTabs">
+        <button type="button" onclick="selectFacility('bridging')" data-tab="bridging" class="facility-tab active text-left rounded-xl p-5">
+          <div class="flex items-center justify-between">
+            <span class="tab-kicker font-mono text-[10px] uppercase tracking-[0.18em] text-goldDark font-semibold">01 · Up to 75% LTV</span>
+            <span class="font-mono text-xs opacity-60">→</span>
+          </div>
+          <div class="text-lg font-bold mt-2">Bridging Finance</div>
+          <div class="tab-sub text-xs text-stone mt-1">Auction deadlines, chain-breaks &amp; heavy refurb</div>
+        </button>
+
+        <button type="button" onclick="selectFacility('development')" data-tab="development" class="facility-tab text-left rounded-xl p-5">
+          <div class="flex items-center justify-between">
+            <span class="tab-kicker font-mono text-[10px] uppercase tracking-[0.18em] text-goldDark font-semibold">02 · Staged Drawdowns</span>
+            <span class="font-mono text-xs opacity-60">→</span>
+          </div>
+          <div class="text-lg font-bold mt-2">Development Finance</div>
+          <div class="tab-sub text-xs text-stone mt-1">Ground-up schemes, conversions &amp; part-built sites</div>
+        </button>
+
+        <button type="button" onclick="selectFacility('commercial')" data-tab="commercial" class="facility-tab text-left rounded-xl p-5">
+          <div class="flex items-center justify-between">
+            <span class="tab-kicker font-mono text-[10px] uppercase tracking-[0.18em] text-goldDark font-semibold">03 · 3–25 Year Terms</span>
+            <span class="font-mono text-xs opacity-60">→</span>
+          </div>
+          <div class="text-lg font-bold mt-2">Commercial Mortgages</div>
+          <div class="tab-sub text-xs text-stone mt-1">Owner-occupier premises, industrial &amp; mixed-use</div>
+        </button>
+
+        <button type="button" onclick="selectFacility('btl')" data-tab="btl" class="facility-tab text-left rounded-xl p-5">
+          <div class="flex items-center justify-between">
+            <span class="tab-kicker font-mono text-[10px] uppercase tracking-[0.18em] text-goldDark font-semibold">04 · SPV, HMO &amp; MUFB</span>
+            <span class="font-mono text-xs opacity-60">→</span>
+          </div>
+          <div class="text-lg font-bold mt-2">Buy-to-Let &amp; Portfolio</div>
+          <div class="tab-sub text-xs text-stone mt-1">Corporate SPVs, multi-unit blocks &amp; equity release</div>
+        </button>
+
+        <button type="button" onclick="selectFacility('asset')" data-tab="asset" class="facility-tab text-left rounded-xl p-5">
+          <div class="flex items-center justify-between">
+            <span class="tab-kicker font-mono text-[10px] uppercase tracking-[0.18em] text-goldDark font-semibold">05 · Cash Flow &amp; Plant</span>
+            <span class="font-mono text-xs opacity-60">→</span>
+          </div>
+          <div class="text-lg font-bold mt-2">Asset &amp; Invoice Finance</div>
+          <div class="tab-sub text-xs text-stone mt-1">Machinery leasing, fleet &amp; up to 90% invoice advance</div>
+        </button>
+
+        <button type="button" onclick="selectFacility('refinance')" data-tab="refinance" class="facility-tab text-left rounded-xl p-5">
+          <div class="flex items-center justify-between">
+            <span class="tab-kicker font-mono text-[10px] uppercase tracking-[0.18em] text-goldDark font-semibold">06 · Exit &amp; Restructure</span>
+            <span class="font-mono text-xs opacity-60">→</span>
+          </div>
+          <div class="text-lg font-bold mt-2">Bridge Refinance &amp; Exit</div>
+          <div class="tab-sub text-xs text-stone mt-1">Term exits, dev-exit loans &amp; maturing bridge switches</div>
+        </button>
+      </div>
+
+      <!-- Active Facility Detail Panel -->
+      <div id="facilityDetailPanel" class="mt-8 bg-white border border-borderWarm rounded-2xl p-7 sm:p-10 shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+          <!-- Left: Description & Use Cases -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <div id="facBadge" class="font-mono text-xs uppercase tracking-[0.2em] text-goldDark font-semibold">Short-Term Property Finance</div>
+              <h3 id="facTitle" class="font-editorial text-3xl sm:text-4xl font-bold text-obsidian mt-1">Bridging Finance</h3>
+              <p id="facLead" class="mt-3 text-sm sm:text-base text-stone leading-relaxed"></p>
+            </div>
+
+            <div id="facUseCases" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+
+            <div class="bg-alabaster border border-borderWarm rounded-xl p-5 space-y-3">
+              <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-obsidian font-bold">Packaging Checklist (What Underwriters Look For)</div>
+              <ul id="facChecklist" class="space-y-2 text-xs sm:text-sm text-stone"></ul>
+            </div>
           </div>
 
-          <div class="service-card p-7 flex flex-col justify-between">
+          <!-- Right: Indicative Parameters & Direct Action -->
+          <div class="lg:col-span-5 flex flex-col justify-between bg-obsidian text-white rounded-2xl p-7 border border-borderDark space-y-6">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-obsidian text-amberGold flex items-center justify-center font-bold text-sm">02</div>
-              <h3 class="text-xl font-bold text-obsidian mt-5">Professional Landlords</h3>
-              <p class="mt-2.5 text-sm text-ash leading-relaxed">
-                From single SPV acquisitions to multi-unit blocks (MUFBs), licensed HMOs, and portfolio refinancing structured around lender interest-cover stress tests.
+              <div class="font-mono text-[11px] uppercase tracking-[0.2em] text-goldBright font-semibold">Indicative Parameters*</div>
+              <dl id="facSpecs" class="mt-4 divide-y divide-borderDark text-sm"></dl>
+            </div>
+
+            <div class="space-y-3 pt-2">
+              <a
+                href="#enquire"
+                id="facEnquireBtn"
+                class="block w-full text-center py-3.5 px-5 rounded-xl bg-gold hover:bg-goldBright text-obsidian text-xs uppercase tracking-[0.16em] font-bold transition-colors"
+              >
+                Enquire About Bridging Finance
+              </a>
+              <a
+                href="tel:+442035356406"
+                class="block w-full text-center py-3 px-5 rounded-xl bg-steelCard border border-borderDark text-white hover:border-gold/50 text-xs font-semibold transition-colors"
+              >
+                Speak to the Desk: +44 (0)20 3535 6406
+              </a>
+              <p class="text-[11px] text-slate-400 leading-relaxed pt-1">
+                *Indicative figures only; subject to status, valuation, underwriting, and lender terms.
               </p>
             </div>
-            <button type="button" onclick="navigateTo('btl')" class="mt-6 text-xs uppercase tracking-widest font-bold text-obsidian hover:text-amberHover inline-flex items-center gap-1.5">
-              Explore Landlord Facilities <span>→</span>
-            </button>
           </div>
 
-          <div class="service-card p-7 flex flex-col justify-between">
-            <div>
-              <div class="w-11 h-11 rounded-xl bg-obsidian text-amberGold flex items-center justify-center font-bold text-sm">03</div>
-              <h3 class="text-xl font-bold text-obsidian mt-5">SME Business Owners</h3>
-              <p class="mt-2.5 text-sm text-ash leading-relaxed">
-                Scale operations without equity dilution through commercial owner-occupier mortgages, asset &amp; equipment finance, invoice discounting, and working capital loans.
-              </p>
-            </div>
-            <button type="button" onclick="navigateTo('asset')" class="mt-6 text-xs uppercase tracking-widest font-bold text-obsidian hover:text-amberHover inline-flex items-center gap-1.5">
-              Explore SME Finance <span>→</span>
-            </button>
-          </div>
         </div>
       </div>
-    </section>
 
-    <!-- Competitive Finance Facilities Grid -->
-    <section class="py-16 sm:py-20 border-b border-lineLight">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BRIEFING VIDEO SECTION — Direct vs Whole-of-Market                    -->
+  <!-- ===================================================================== -->
+  <section id="briefing" class="scroll-mt-24 py-20 sm:py-24 border-b border-borderWarm bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+        <!-- Editorial Copy -->
+        <div class="lg:col-span-5 space-y-5 order-2 lg:order-1">
+          <div class="font-mono text-xs uppercase tracking-[0.22em] text-goldDark font-semibold">02 / Market Briefing</div>
+          <h2 class="font-editorial text-4xl sm:text-5xl text-obsidian font-bold leading-[1.04]">
+            Direct Lender vs <span class="italic font-semibold text-stone">Whole-of-Market Desk</span>
+          </h2>
+          <p class="text-sm sm:text-base text-stone leading-relaxed">
+            Approaching a single bank restricts you to one credit committee, one valuation panel, and one narrow appetite box. In a time-sensitive acquisition, finding out three weeks later that a deal falls outside policy costs you the property.
+          </p>
+
+          <ul class="space-y-3.5 text-sm text-ink pt-1">
+            <li class="flex gap-3">
+              <span class="mt-0.5 w-5 h-5 shrink-0 rounded-full bg-obsidian text-goldBright flex items-center justify-center text-[11px] font-bold">✓</span>
+              <span>We benchmark your structure across 300+ specialist lenders before submitting a single application.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-0.5 w-5 h-5 shrink-0 rounded-full bg-obsidian text-goldBright flex items-center justify-center text-[11px] font-bold">✓</span>
+              <span>Every file is packaged to institutional underwriting standards upfront.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-0.5 w-5 h-5 shrink-0 rounded-full bg-obsidian text-goldBright flex items-center justify-center text-[11px] font-bold">✓</span>
+              <span>No upfront assessment fee; all terms and fees disclosed transparently before commitment.</span>
+            </li>
+          </ul>
+
+          <div class="flex flex-wrap items-center gap-4 pt-3">
+            <a
+              href="#enquire"
+              onclick="presetFacility('Initial Funding Assessment')"
+              class="px-6 py-3.5 rounded-xl bg-obsidian hover:bg-slateDeep text-goldBright text-xs uppercase tracking-[0.14em] font-bold transition-colors"
+            >
+              Request Free Assessment
+            </a>
+            <a
+              href="https://youtu.be/wciT16gyKOs"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-semibold text-stone hover:text-goldDark underline"
+            >
+              Watch on YouTube ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Video Player Card -->
+        <div class="lg:col-span-7 order-1 lg:order-2">
+          <div class="rounded-2xl bg-obsidian p-3 shadow-[0_30px_60px_-25px_rgba(10,18,30,0.45)] border border-borderDark">
+            <div id="briefingVideo" class="relative rounded-xl overflow-hidden bg-obsidian aspect-video group">
+              <button
+                type="button"
+                onclick="playBriefingVideo()"
+                aria-label="Play video: Broker vs Direct Lender – The Truth About Property Finance"
+                class="absolute inset-0 w-full h-full text-left cursor-pointer"
+              >
+                <img
+                  src="https://i.ytimg.com/vi/wciT16gyKOs/maxresdefault.jpg"
+                  alt="Broker vs Direct Lender video preview"
+                  class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  loading="lazy"
+                />
+                <span class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-obsidian/15 to-obsidian/25"></span>
+
+                <!-- Logo badge -->
+                <span class="absolute top-4 left-4 flex items-center gap-2.5 bg-obsidian/85 backdrop-blur-sm px-3 py-1.5 rounded-full border border-gold/40">
+                  <img src="https://raw.githubusercontent.com/henryromanenko-creator/site-assets/main/Logo.png" alt="" class="w-6 h-6 object-contain rounded-full" />
+                  <span class="text-goldBright font-mono text-[10px] uppercase tracking-[0.16em] font-medium">BridgFunder Briefing</span>
+                </span>
+
+                <!-- Play button -->
+                <span class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                  <span class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gold group-hover:bg-goldBright text-obsidian flex items-center justify-center shadow-2xl ring-8 ring-gold/25 transition-all group-hover:scale-105">
+                    <svg class="w-7 h-7 sm:w-8 sm:h-8 ml-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.04-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14z"/></svg>
+                  </span>
+                </span>
+
+                <span class="absolute bottom-4 left-4 text-white text-xs font-semibold tracking-wide">▶ Click to play briefing (3 min 50 sec)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- WHO WE PARTNER WITH — Client Sectors                                  -->
+  <!-- ===================================================================== -->
+  <section id="sectors" class="scroll-mt-24 py-20 sm:py-24 border-b border-borderWarm bg-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <div class="font-mono text-xs uppercase tracking-[0.22em] text-goldDark font-semibold">03 / Client Sectors</div>
+        <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-obsidian mt-2">
+          Who We Partner With
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-stone leading-relaxed">
+          We structure unregulated property and commercial debt facilities for corporate entities, SPVs, and established business owners across England &amp; Wales.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-7">
+        <div class="editorial-card rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="font-mono text-xs text-goldDark font-semibold">SECTOR I</div>
+            <h3 class="font-editorial text-3xl font-bold text-obsidian mt-2">Property Developers</h3>
+            <p class="mt-3 text-sm text-stone leading-relaxed">
+              Site acquisition bridging, permitted development conversions, heavy refurbishment, and ground-up construction funding with staged QS drawdowns.
+            </p>
+          </div>
+          <a href="#facilities" onclick="selectFacility('development')" class="mt-7 font-mono text-xs uppercase tracking-widest font-semibold text-obsidian hover:text-goldDark inline-flex items-center gap-2">
+            Inspect Development Terms <span>→</span>
+          </a>
+        </div>
+
+        <div class="editorial-card rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="font-mono text-xs text-goldDark font-semibold">SECTOR II</div>
+            <h3 class="font-editorial text-3xl font-bold text-obsidian mt-2">Portfolio Landlords</h3>
+            <p class="mt-3 text-sm text-stone leading-relaxed">
+              Limited Company SPV mortgages, multi-unit freehold blocks (MUFBs), licensed HMOs, and portfolio equity release structured around lender ICR stress tests.
+            </p>
+          </div>
+          <a href="#facilities" onclick="selectFacility('btl')" class="mt-7 font-mono text-xs uppercase tracking-widest font-semibold text-obsidian hover:text-goldDark inline-flex items-center gap-2">
+            Inspect Landlord Terms <span>→</span>
+          </a>
+        </div>
+
+        <div class="editorial-card rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="font-mono text-xs text-goldDark font-semibold">SECTOR III</div>
+            <h3 class="font-editorial text-3xl font-bold text-obsidian mt-2">SME Business Owners</h3>
+            <p class="mt-3 text-sm text-stone leading-relaxed">
+              Scale operations without diluting equity through owner-occupier commercial mortgages, plant &amp; vehicle asset finance, and invoice discounting facilities.
+            </p>
+          </div>
+          <a href="#facilities" onclick="selectFacility('asset')" class="mt-7 font-mono text-xs uppercase tracking-widest font-semibold text-obsidian hover:text-goldDark inline-flex items-center gap-2">
+            Inspect SME Terms <span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- REPRESENTATIVE TRANSACTIONS & 3-STEP EXECUTION                        -->
+  <!-- ===================================================================== -->
+  <section id="transactions" class="scroll-mt-24 py-20 sm:py-24 border-b border-borderWarm bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+      <!-- Representative Case Studies -->
+      <div>
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
-            <div class="text-xs uppercase tracking-[0.2em] text-amberHover font-bold">Core Facilities</div>
-            <h2 class="font-display-serif text-4xl sm:text-5xl text-obsidian mt-2">
-              Competitive Finance Facilities
+            <div class="font-mono text-xs uppercase tracking-[0.22em] text-goldDark font-semibold">04 / Track Record</div>
+            <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-obsidian mt-2">
+              Representative Transactions
             </h2>
           </div>
-          <p class="text-sm text-ash max-w-md">
-            Select any facility below to inspect typical terms, eligibility criteria, and required documentation.
+          <p class="text-sm text-stone max-w-md">
+            Examples of how upfront packaging resolves tight auction notices, staged builds, and complex portfolio refinances.
           </p>
         </div>
 
-        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Card 1 -->
-          <div class="service-card p-6 flex flex-col justify-between">
-            <div>
-              <span class="inline-block px-2.5 py-1 rounded bg-cloud text-obsidian text-[11px] font-semibold">Up to 75% LTV</span>
-              <h3 class="text-lg font-bold text-obsidian mt-3">Bridging Finance</h3>
-              <p class="mt-2 text-sm text-ash leading-relaxed">
-                Rapid short-term capital for auction purchases, chain-breaking, unmortgageable properties, and light-to-heavy refurbishments.
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-7">
+          <article class="bg-alabaster border border-borderWarm rounded-2xl p-7 flex flex-col justify-between">
+            <div class="space-y-3">
+              <span class="inline-block font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-obsidian text-goldBright">Development · £2.1m</span>
+              <h3 class="font-editorial text-2xl font-bold text-obsidian">Multi-Unit Residential Scheme — Croydon</h3>
+              <p class="text-xs sm:text-sm text-stone leading-relaxed">
+                <strong>Challenge:</strong> Developer needed acquisition capital plus staged build drawdowns across 4 residential units without a six-week high-street delay.
+              </p>
+              <p class="text-xs sm:text-sm text-stone leading-relaxed">
+                <strong>Execution:</strong> Placed with a specialist development funder offering QS-verified drawdowns against GDV and a clear refinance/sale exit.
               </p>
             </div>
-            <div class="mt-5 pt-4 border-t border-lineLight flex items-center justify-between">
-              <button type="button" onclick="navigateTo('bridging')" class="text-xs font-bold text-obsidian hover:text-amberHover">Facility Details →</button>
-              <button type="button" onclick="openEnquiryModal('Bridging Finance')" class="text-xs font-semibold text-amberHover hover:underline">Enquire</button>
-            </div>
-          </div>
+            <a href="#enquire" onclick="presetFacility('Development Finance')" class="mt-6 font-mono text-xs font-semibold text-obsidian hover:text-goldDark">
+              Discuss a Similar Scheme →
+            </a>
+          </article>
 
-          <!-- Card 2 -->
-          <div class="service-card p-6 flex flex-col justify-between">
-            <div>
-              <span class="inline-block px-2.5 py-1 rounded bg-cloud text-obsidian text-[11px] font-semibold">Staged Drawdowns</span>
-              <h3 class="text-lg font-bold text-obsidian mt-3">Development Finance</h3>
-              <p class="mt-2 text-sm text-ash leading-relaxed">
-                Tailored funding for ground-up residential builds, commercial-to-resi conversions, and permitted development schemes.
+          <article class="bg-alabaster border border-borderWarm rounded-2xl p-7 flex flex-col justify-between">
+            <div class="space-y-3">
+              <span class="inline-block font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-obsidian text-goldBright">Auction Bridge · 10 Days</span>
+              <h3 class="font-editorial text-2xl font-bold text-obsidian">Fast Auction Completion — Greater London</h3>
+              <p class="text-xs sm:text-sm text-stone leading-relaxed">
+                <strong>Challenge:</strong> Investor acquired an unmortgageable refurbishment lot at auction with a strict 14-day completion notice and no facility lined up.
+              </p>
+              <p class="text-xs sm:text-sm text-stone leading-relaxed">
+                <strong>Execution:</strong> Instructed dual-representation solicitors and a desktop-valuation bridging lender immediately post-hammer, completing in 10 working days.
               </p>
             </div>
-            <div class="mt-5 pt-4 border-t border-lineLight flex items-center justify-between">
-              <button type="button" onclick="navigateTo('development')" class="text-xs font-bold text-obsidian hover:text-amberHover">Facility Details →</button>
-              <button type="button" onclick="openEnquiryModal('Development Finance')" class="text-xs font-semibold text-amberHover hover:underline">Enquire</button>
-            </div>
-          </div>
+            <a href="#enquire" onclick="presetFacility('Bridging Finance')" class="mt-6 font-mono text-xs font-semibold text-obsidian hover:text-goldDark">
+              Prepare for an Auction Lot →
+            </a>
+          </article>
 
-          <!-- Card 3 -->
-          <div class="service-card p-6 flex flex-col justify-between">
-            <div>
-              <span class="inline-block px-2.5 py-1 rounded bg-cloud text-obsidian text-[11px] font-semibold">Owner-Occupier &amp; Investment</span>
-              <h3 class="text-lg font-bold text-obsidian mt-3">Commercial Mortgages</h3>
-              <p class="mt-2 text-sm text-ash leading-relaxed">
-                Long-term debt structures for trading premises, industrial units, offices, retail parades, and semi-commercial mixed-use assets.
+          <article class="bg-alabaster border border-borderWarm rounded-2xl p-7 flex flex-col justify-between">
+            <div class="space-y-3">
+              <span class="inline-block font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded bg-obsidian text-goldBright">Portfolio · 6 Flats</span>
+              <h3 class="font-editorial text-2xl font-bold text-obsidian">East London Portfolio Restructure</h3>
+              <p class="text-xs sm:text-sm text-stone leading-relaxed">
+                <strong>Challenge:</strong> Landlord held six flats across Ilford, Barking, and Romford on a rising tracker rate and wanted to fix terms while releasing equity.
+              </p>
+              <p class="text-xs sm:text-sm text-stone leading-relaxed">
+                <strong>Execution:</strong> Underwrote the aggregate rent roll against lender ICR stress rates and packaged the full AST and EPC file upfront.
               </p>
             </div>
-            <div class="mt-5 pt-4 border-t border-lineLight flex items-center justify-between">
-              <button type="button" onclick="navigateTo('commercial')" class="text-xs font-bold text-obsidian hover:text-amberHover">Facility Details →</button>
-              <button type="button" onclick="openEnquiryModal('Commercial Mortgages')" class="text-xs font-semibold text-amberHover hover:underline">Enquire</button>
-            </div>
-          </div>
-
-          <!-- Card 4 -->
-          <div class="service-card p-6 flex flex-col justify-between">
-            <div>
-              <span class="inline-block px-2.5 py-1 rounded bg-cloud text-obsidian text-[11px] font-semibold">SPV, HMO &amp; MUFB</span>
-              <h3 class="text-lg font-bold text-obsidian mt-3">Buy-to-Let &amp; Portfolio</h3>
-              <p class="mt-2 text-sm text-ash leading-relaxed">
-                Specialist lending for Limited Company SPVs, multi-property portfolios, HMOs, and holiday lets with stress-tested ICR structuring.
-              </p>
-            </div>
-            <div class="mt-5 pt-4 border-t border-lineLight flex items-center justify-between">
-              <button type="button" onclick="navigateTo('btl')" class="text-xs font-bold text-obsidian hover:text-amberHover">Facility Details →</button>
-              <button type="button" onclick="openEnquiryModal('Buy-to-Let & Portfolio')" class="text-xs font-semibold text-amberHover hover:underline">Enquire</button>
-            </div>
-          </div>
-
-          <!-- Card 5 -->
-          <div class="service-card p-6 flex flex-col justify-between">
-            <div>
-              <span class="inline-block px-2.5 py-1 rounded bg-cloud text-obsidian text-[11px] font-semibold">Cash Flow &amp; Equipment</span>
-              <h3 class="text-lg font-bold text-obsidian mt-3">Asset &amp; Invoice Finance</h3>
-              <p class="mt-2 text-sm text-ash leading-relaxed">
-                Unlock up to 90% of unpaid B2B invoices or fund plant, machinery, and commercial vehicles over 1–7 year terms without tying up cash.
-              </p>
-            </div>
-            <div class="mt-5 pt-4 border-t border-lineLight flex items-center justify-between">
-              <button type="button" onclick="navigateTo('asset')" class="text-xs font-bold text-obsidian hover:text-amberHover">Facility Details →</button>
-              <button type="button" onclick="openEnquiryModal('Asset & Invoice Finance')" class="text-xs font-semibold text-amberHover hover:underline">Enquire</button>
-            </div>
-          </div>
-
-          <!-- Card 6 -->
-          <div class="service-card p-6 flex flex-col justify-between">
-            <div>
-              <span class="inline-block px-2.5 py-1 rounded bg-cloud text-obsidian text-[11px] font-semibold">Exit &amp; Term Restructure</span>
-              <h3 class="text-lg font-bold text-obsidian mt-3">Bridge Refinance &amp; Exit</h3>
-              <p class="mt-2 text-sm text-ash leading-relaxed">
-                Transition smoothly off expiring short-term facilities onto competitive term debt, development exit bridges, or capital-raise refinances.
-              </p>
-            </div>
-            <div class="mt-5 pt-4 border-t border-lineLight flex items-center justify-between">
-              <button type="button" onclick="navigateTo('refinance')" class="text-xs font-bold text-obsidian hover:text-amberHover">Facility Details →</button>
-              <button type="button" onclick="openEnquiryModal('Bridge Refinance & Exit')" class="text-xs font-semibold text-amberHover hover:underline">Enquire</button>
-            </div>
-          </div>
+            <a href="#enquire" onclick="presetFacility('Buy-to-Let & Portfolio')" class="mt-6 font-mono text-xs font-semibold text-obsidian hover:text-goldDark">
+              Review Your Portfolio →
+            </a>
+          </article>
         </div>
       </div>
-    </section>
 
-    <!-- 3-Step Execution Process -->
-    <section class="py-16 sm:py-20 bg-white border-b border-lineLight">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto">
-          <div class="text-xs uppercase tracking-[0.2em] text-amberHover font-bold">Our Process</div>
-          <h2 class="font-display-serif text-4xl sm:text-5xl text-obsidian mt-2">
+      <!-- 3-Step Execution Process -->
+      <div id="process" class="scroll-mt-24 pt-16 border-t border-borderWarm">
+        <div class="max-w-2xl">
+          <div class="font-mono text-xs uppercase tracking-[0.22em] text-goldDark font-semibold">05 / Execution</div>
+          <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-obsidian mt-2">
             How We Secure Your Funding
           </h2>
         </div>
 
-        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div class="p-7 rounded-2xl bg-cloud border border-lineLight">
-            <div class="text-xs font-bold uppercase tracking-widest text-amberHover">Step 01</div>
-            <h3 class="text-xl font-bold text-obsidian mt-2">The Consultation</h3>
-            <p class="mt-3 text-sm text-ash leading-relaxed">
-              No jargon—just a straight-talking fact-find covering your asset, timeline, exit strategy, and commercial objective so we understand the full picture first.
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="border-l-2 border-gold pl-6 py-1">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-goldDark">Stage 01</div>
+            <h3 class="font-editorial text-2xl font-bold text-obsidian mt-1">The Consultation</h3>
+            <p class="mt-2.5 text-sm text-stone leading-relaxed">
+              No jargon—just a direct, commercial fact-find covering your asset, timeline, exit strategy, and objective so we understand the entire transaction first.
             </p>
           </div>
 
-          <div class="p-7 rounded-2xl bg-cloud border border-lineLight">
-            <div class="text-xs font-bold uppercase tracking-widest text-amberHover">Step 02</div>
-            <h3 class="text-xl font-bold text-obsidian mt-2">The Market Search</h3>
-            <p class="mt-3 text-sm text-ash leading-relaxed">
-              We benchmark your scenario across 300+ specialist UK lenders—identifying the underwriters whose criteria genuinely fit your asset and negotiating clear heads of terms.
+          <div class="border-l-2 border-gold pl-6 py-1">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-goldDark">Stage 02</div>
+            <h3 class="font-editorial text-2xl font-bold text-obsidian mt-1">The Market Search</h3>
+            <p class="mt-2.5 text-sm text-stone leading-relaxed">
+              We benchmark your scenario across 300+ specialist UK lenders—matching your deal to underwriters with active appetite and negotiating clear heads of terms.
             </p>
           </div>
 
-          <div class="p-7 rounded-2xl bg-cloud border border-lineLight">
-            <div class="text-xs font-bold uppercase tracking-widest text-amberHover">Step 03</div>
-            <h3 class="text-xl font-bold text-obsidian mt-2">The Execution</h3>
-            <p class="mt-3 text-sm text-ash leading-relaxed">
-              We package your file to institutional standards and coordinate between valuers, solicitors, and the lender’s underwriting desk through to drawdown.
+          <div class="border-l-2 border-gold pl-6 py-1">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-goldDark">Stage 03</div>
+            <h3 class="font-editorial text-2xl font-bold text-obsidian mt-1">The Execution</h3>
+            <p class="mt-2.5 text-sm text-stone leading-relaxed">
+              We package your file to institutional standards and coordinate directly between valuers, solicitors, and the lender’s underwriting desk through to drawdown.
             </p>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- Market Briefing Newsletter & Direct CTA -->
-    <section class="py-16 sm:py-20 bg-obsidian text-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div class="lg:col-span-7 space-y-4">
-            <div class="text-xs uppercase tracking-[0.2em] text-amberGold font-bold">Market Intelligence</div>
-            <h2 class="font-display-serif text-4xl sm:text-5xl text-white">
-              Stay Ahead of UK Lending Criteria
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- ON-PAGE ENQUIRY DESK & MARKET NOTES (Connected to Google Apps Script) -->
+  <!-- ===================================================================== -->
+  <section id="enquire" class="scroll-mt-24 py-20 sm:py-24 bg-obsidian text-white border-b border-borderDark architectural-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Left Column: Direct Desk Details + Market Notes -->
+        <div class="lg:col-span-5 space-y-8">
+          <div>
+            <div class="font-mono text-xs uppercase tracking-[0.22em] text-goldBright font-semibold">06 / Direct Desk</div>
+            <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-white mt-2 leading-tight">
+              Start Your Funding <span class="italic font-semibold text-goldBright">Assessment.</span>
             </h2>
-            <p class="text-slate-300 text-sm sm:text-base max-w-xl leading-relaxed">
-              Receive concise market notes on swap-rate movements, lender appetite, and practical structuring checklists for London and UK property operators.
+            <p class="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed">
+              No upfront assessment fee. Share a brief outline of your requirement below—or open our dedicated <a href="./form.html" class="text-goldBright underline hover:text-white">full-page enquiry form</a>—and receive an immediate confirmation reference.
             </p>
           </div>
 
-          <div class="lg:col-span-5">
-            <form name="bridgfunder-newsletter" onsubmit="handleNewsletterSubmit(event)" class="bg-slateDeep border border-lineDark rounded-2xl p-6 space-y-4">
+          <!-- Direct Contact Block -->
+          <div class="rounded-2xl bg-slateDeep border border-borderDark p-6 space-y-3">
+            <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-goldBright">Speak With Principal Desk</div>
+            <div class="text-lg font-bold text-white">Henry Romanenko</div>
+            <div class="space-y-1.5 text-sm">
+              <div>
+                <a href="tel:+442035356406" class="text-white hover:text-goldBright font-semibold transition-colors">
+                  Tel: +44 (0)20 3535 6406
+                </a>
+              </div>
+              <div>
+                <a href="mailto:contact@bridgfunderlondon.co.uk" class="text-slate-300 hover:text-goldBright transition-colors">
+                  Email: contact@bridgfunderlondon.co.uk
+                </a>
+              </div>
+              <div class="text-xs text-slate-400 pt-1">
+                80A Ruskin Avenue, London, DA16 3QQ
+              </div>
+            </div>
+          </div>
+
+          <!-- Market Intelligence Newsletter -->
+          <div class="rounded-2xl bg-slateDeep/80 border border-borderDark p-6 space-y-4">
+            <div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-goldBright">Market Intelligence</div>
+              <h3 class="font-editorial text-2xl font-bold text-white mt-1">UK Lending Criteria Notes</h3>
+              <p class="text-xs text-slate-400 mt-1">
+                Concise notes on swap-rate movements, lender appetite, and structuring checklists.
+              </p>
+            </div>
+            <form name="bridgfunder-newsletter" onsubmit="handleNewsletterSubmit(event)" class="space-y-3">
               <div class="bf-hp" aria-hidden="true">
                 <label for="subBotField">Leave this field empty</label>
                 <input id="subBotField" name="bot-field" type="text" tabindex="-1" autocomplete="off" />
               </div>
-              <div>
-                <label for="subEmail" class="block text-xs font-semibold text-slate-300 mb-1.5">Business Email Address</label>
+              <div class="flex flex-col sm:flex-row gap-2.5">
                 <input
                   id="subEmail"
                   name="email"
                   type="email"
                   required
                   placeholder="director@company.co.uk"
-                  class="w-full px-4 py-3 rounded-xl bg-obsidian border border-lineDark text-white text-sm focus:outline-none focus:border-amberGold"
+                  class="flex-1 px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-white text-sm focus:outline-none focus:border-goldBright"
                 />
+                <button
+                  type="submit"
+                  id="subSubmitBtn"
+                  class="px-5 py-3 rounded-xl bg-gold hover:bg-goldBright text-obsidian text-xs uppercase tracking-widest font-bold transition-colors shrink-0 disabled:opacity-60"
+                >
+                  Subscribe
+                </button>
               </div>
-              <button
-                type="submit"
-                id="subSubmitBtn"
-                class="w-full py-3 rounded-xl bg-amberGold hover:bg-amberHover text-obsidian text-xs uppercase tracking-widest font-bold transition-colors disabled:opacity-60"
-              >
-                Subscribe to Market Notes
-              </button>
-              <div id="subStatus" class="hidden text-xs text-amberGold font-medium" role="status" aria-live="polite"></div>
+              <div id="subStatus" class="hidden text-xs text-goldBright font-medium" role="status" aria-live="polite"></div>
               <p class="text-[11px] text-slate-400">
-                B2B market updates only. Unsubscribe with one click at any time in accordance with UK PECR &amp; GDPR.
+                B2B market updates only. Unsubscribe at any time in accordance with UK PECR &amp; GDPR.
               </p>
             </form>
           </div>
         </div>
-      </div>
-    </section>
-  </div>
 
-  <!-- ===================================================================== -->
-  <!-- VIEW 2: DEDICATED SERVICE PAGE (Dynamically populated for all 6 lines) -->
-  <!-- ===================================================================== -->
-  <div id="view-service" class="hidden view-panel">
-    <section class="bg-obsidian text-white py-14 sm:py-20 border-b border-lineDark">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <button type="button" onclick="navigateTo('home')" class="text-xs text-amberGold hover:underline font-semibold mb-4 inline-flex items-center gap-1.5">
-          ← Back to Overview
-        </button>
-        <div id="srvBadge" class="text-xs uppercase tracking-[0.2em] text-amberGold font-bold"></div>
-        <h1 id="srvTitle" class="font-display-serif text-4xl sm:text-6xl text-white mt-2"></h1>
-        <p id="srvLead" class="mt-4 text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed"></p>
-        <div class="mt-7 flex flex-wrap gap-4">
-          <button
-            type="button"
-            id="srvEnquireBtn"
-            class="px-6 py-3.5 rounded-xl bg-amberGold hover:bg-amberHover text-obsidian text-sm font-bold transition-colors"
-          >
-            Request Indicative Terms
-          </button>
-          <a href="tel:+442035356406" class="px-6 py-3.5 rounded-xl bg-steelCard border border-lineDark text-white text-sm font-semibold">
-            Call +44 (0)20 3535 6406
-          </a>
+        <!-- Right Column: Inline Enquiry Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-white text-ink rounded-2xl p-7 sm:p-10 shadow-2xl border border-borderWarm">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-borderWarm pb-4">
+              <div>
+                <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-goldDark font-bold">Confidential Submission</div>
+                <h3 class="font-editorial text-3xl font-bold text-obsidian mt-0.5">Enquiry Outline</h3>
+              </div>
+              <a href="./form.html" class="font-mono text-[11px] text-goldDark hover:underline">Standalone Form ↗</a>
+            </div>
+
+            <form id="inlineEnquiryForm" onsubmit="handleFundingEnquiry(event)" class="mt-6 space-y-4" novalidate>
+              <div class="bf-hp" aria-hidden="true">
+                <label for="fBotField">Leave this field empty</label>
+                <input id="fBotField" name="bot-field" type="text" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="fName" class="block text-xs font-semibold text-obsidian mb-1.5">Full Name *</label>
+                  <input id="fName" name="name" type="text" required placeholder="Your full name" class="w-full px-4 py-3 rounded-xl border border-borderWarm bg-alabaster/60 text-sm focus:bg-white focus:outline-none focus:border-gold" />
+                </div>
+                <div>
+                  <label for="fCompany" class="block text-xs font-semibold text-obsidian mb-1.5">Company / SPV Name</label>
+                  <input id="fCompany" name="company" type="text" placeholder="Optional" class="w-full px-4 py-3 rounded-xl border border-borderWarm bg-alabaster/60 text-sm focus:bg-white focus:outline-none focus:border-gold" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="fEmail" class="block text-xs font-semibold text-obsidian mb-1.5">Business Email *</label>
+                  <input id="fEmail" name="email" type="email" required placeholder="name@company.co.uk" class="w-full px-4 py-3 rounded-xl border border-borderWarm bg-alabaster/60 text-sm focus:bg-white focus:outline-none focus:border-gold" />
+                </div>
+                <div>
+                  <label for="fPhone" class="block text-xs font-semibold text-obsidian mb-1.5">Direct Telephone *</label>
+                  <input id="fPhone" name="phone" type="tel" required placeholder="+44 7..." class="w-full px-4 py-3 rounded-xl border border-borderWarm bg-alabaster/60 text-sm focus:bg-white focus:outline-none focus:border-gold" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="fFacility" class="block text-xs font-semibold text-obsidian mb-1.5">Facility Type</label>
+                  <select id="fFacility" name="facility" class="w-full px-4 py-3 rounded-xl border border-borderWarm bg-alabaster/60 text-sm focus:bg-white focus:outline-none focus:border-gold">
+                    <option value="General Funding Enquiry" selected>General Funding Enquiry</option>
+                    <option value="Initial Funding Assessment">Initial Funding Assessment</option>
+                    <option value="Bridging Finance">Bridging Finance</option>
+                    <option value="Development Finance">Development Finance</option>
+                    <option value="Commercial Mortgages">Commercial Mortgages</option>
+                    <option value="Buy-to-Let & Portfolio">Buy-to-Let &amp; Portfolio</option>
+                    <option value="Asset & Invoice Finance">Asset &amp; Invoice Finance</option>
+                    <option value="Bridge Refinance & Exit">Bridge Refinance &amp; Exit</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="fLoan" class="block text-xs font-semibold text-obsidian mb-1.5">Estimated Loan Amount (£)</label>
+                  <input id="fLoan" name="loan_amount" type="text" placeholder="e.g. £450,000" class="w-full px-4 py-3 rounded-xl border border-borderWarm bg-alabaster/60 text-sm focus:bg-white focus:outline-none focus:border-gold" />
+                </div>
+              </div>
+
+              <div>
+                <label for="fSummary" class="block text-xs font-semibold text-obsidian mb-1.5">Security Location, Timeline &amp; Exit Strategy *</label>
+                <textarea id="fSummary" name="summary" rows="4" required placeholder="Briefly outline the property or business, estimated value, target completion date, and exit..." class="w-full px-4 py-3 rounded-xl border border-borderWarm bg-alabaster/60 text-sm focus:bg-white focus:outline-none focus:border-gold"></textarea>
+              </div>
+
+              <div class="flex items-start gap-2.5 pt-1">
+                <input id="fConsent" name="consent" type="checkbox" required class="mt-0.5 rounded border-borderWarm text-gold focus:ring-gold" />
+                <label for="fConsent" class="text-xs text-stone leading-relaxed">
+                  I consent to BridgFunder London contacting me by phone or email regarding this commercial finance enquiry in accordance with the Privacy Policy.
+                </label>
+              </div>
+
+              <div id="fStatus" class="hidden p-4 rounded-xl border text-xs space-y-1.5" role="status" aria-live="polite"></div>
+
+              <div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+                <span class="text-[11px] text-stone">No upfront assessment fee · Confirmation sent by email</span>
+                <button type="submit" id="fSubmitBtn" class="px-8 py-3.5 rounded-xl bg-obsidian hover:bg-slateDeep text-goldBright text-xs uppercase tracking-[0.16em] font-bold shadow-md transition-colors disabled:opacity-60">
+                  Submit Enquiry
+                </button>
+              </div>
+            </form>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- ABOUT, GOVERNANCE & MANDATORY FCA DISCLOSURES                         -->
+  <!-- ===================================================================== -->
+  <footer id="governance" class="scroll-mt-24 bg-slateDeep text-slate-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+
+      <!-- About & Contact Grid -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-        <div class="lg:col-span-7 space-y-6">
-          <h2 class="font-display-serif text-3xl text-obsidian">Typical Use Cases &amp; Structuring</h2>
-          <div id="srvUseCases" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
-
-          <div class="bg-white border border-lineLight rounded-2xl p-6 space-y-3">
-            <h3 class="text-base font-bold text-obsidian">What Lenders Look For (Packaging Checklist)</h3>
-            <ul id="srvChecklist" class="space-y-2 text-sm text-ash"></ul>
-          </div>
-        </div>
-
-        <div class="lg:col-span-5">
-          <div class="bg-white border border-lineLight rounded-2xl p-7 shadow-sm space-y-5">
-            <div class="text-xs uppercase tracking-widest text-amberHover font-bold">Indicative Parameters*</div>
-            <dl id="srvSpecs" class="divide-y divide-lineLight text-sm"></dl>
-            <p class="text-[11px] text-ash leading-relaxed">
-              *All figures are indicative only and subject to status, security valuation, underwriting, and lender terms. Arranged via our panel of 300+ UK lenders.
-            </p>
-            <button
-              type="button"
-              id="srvSideBtn"
-              class="w-full py-3.5 rounded-xl bg-obsidian hover:bg-slateDeep text-white text-xs uppercase tracking-widest font-bold transition-colors"
-            >
-              Discuss Your Scenario
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- ===================================================================== -->
-  <!-- VIEW 3: CASE STUDIES PAGE                                             -->
-  <!-- ===================================================================== -->
-  <div id="view-cases" class="hidden view-panel">
-    <section class="bg-obsidian text-white py-14 sm:py-20 border-b border-lineDark">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-xs uppercase tracking-[0.2em] text-amberGold font-bold">Transaction Scenarios</div>
-        <h1 class="font-display-serif text-4xl sm:text-6xl text-white mt-2">Representative Case Studies</h1>
-        <p class="mt-4 text-slate-300 text-base max-w-2xl leading-relaxed">
-          Examples of how whole-of-market packaging resolves tight auction deadlines, part-completed builds, and complex portfolio refinances across London and the South East.
-        </p>
-      </div>
-    </section>
-
-    <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
-        <article class="service-card p-7 flex flex-col justify-between">
-          <div class="space-y-3">
-            <span class="px-2.5 py-1 rounded bg-amberGold/15 text-amberHover text-xs font-bold">Development &amp; Refurbishment</span>
-            <h3 class="text-xl font-bold text-obsidian">£2.1m Multi-Unit Residential Scheme — Croydon</h3>
-            <p class="text-sm text-ash leading-relaxed">
-              <strong>Challenge:</strong> Developer required rapid acquisition funding plus staged build drawdowns across 4 residential units without a six-week high-street underwriting delay.
-            </p>
-            <p class="text-sm text-ash leading-relaxed">
-              <strong>Structure:</strong> Placed with a specialist development lender offering staged QS-verified drawdowns against GDV and a clear refinance/sale exit.
-            </p>
-          </div>
-          <button type="button" onclick="openEnquiryModal('Development Finance')" class="mt-6 text-xs font-bold text-obsidian hover:text-amberHover text-left">
-            Discuss a Similar Scheme →
-          </button>
-        </article>
-
-        <article class="service-card p-7 flex flex-col justify-between">
-          <div class="space-y-3">
-            <span class="px-2.5 py-1 rounded bg-amberGold/15 text-amberHover text-xs font-bold">Auction &amp; Fast Bridge</span>
-            <h3 class="text-xl font-bold text-obsidian">10-Day Auction Completion — Greater London</h3>
-            <p class="text-sm text-ash leading-relaxed">
-              <strong>Challenge:</strong> Investor secured an unmortgageable refurbishment lot at auction with a strict 14-day completion notice and no existing lender facility in place.
-            </p>
-            <p class="text-sm text-ash leading-relaxed">
-              <strong>Structure:</strong> Instructed dual-representation solicitors and desktop/AVM-enabled bridging lender immediately post-hammer, completing inside 10 working days.
-            </p>
-          </div>
-          <button type="button" onclick="openEnquiryModal('Bridging Finance')" class="mt-6 text-xs font-bold text-obsidian hover:text-amberHover text-left">
-            Prepare for an Auction Lot →
-          </button>
-        </article>
-
-        <article class="service-card p-7 flex flex-col justify-between">
-          <div class="space-y-3">
-            <span class="px-2.5 py-1 rounded bg-amberGold/15 text-amberHover text-xs font-bold">Portfolio Refinance</span>
-            <h3 class="text-xl font-bold text-obsidian">6-Flat East London Portfolio Restructure</h3>
-            <p class="text-sm text-ash leading-relaxed">
-              <strong>Challenge:</strong> Landlord held six flats across Ilford, Barking, and Romford on a rising bank tracker rate and needed to consolidate onto fixed terms while releasing equity.
-            </p>
-            <p class="text-sm text-ash leading-relaxed">
-              <strong>Structure:</strong> Underwrote the full aggregate rent roll against lender interest-cover stress rates and packaged the complete AST and EPC file upfront.
-            </p>
-          </div>
-          <button type="button" onclick="openEnquiryModal('Buy-to-Let & Portfolio')" class="mt-6 text-xs font-bold text-obsidian hover:text-amberHover text-left">
-            Review Your Portfolio →
-          </button>
-        </article>
-      </div>
-    </section>
-  </div>
-
-  <!-- ===================================================================== -->
-  <!-- VIEW 4: SME & FUNDING GUIDES PAGE                                     -->
-  <!-- ===================================================================== -->
-  <div id="view-guides" class="hidden view-panel">
-    <section class="bg-obsidian text-white py-14 sm:py-20 border-b border-lineDark">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-xs uppercase tracking-[0.2em] text-amberGold font-bold">Borrower Resources</div>
-        <h1 class="font-display-serif text-4xl sm:text-6xl text-white mt-2">SME &amp; Property Funding Guides</h1>
-        <p class="mt-4 text-slate-300 text-base max-w-2xl leading-relaxed">
-          Plain-English briefings on UK bridging mechanics, auction preparation, landlord stress-testing, and commercial cash-flow finance.
-        </p>
-      </div>
-    </section>
-
-    <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-      <div class="service-card p-7">
-        <div class="text-xs font-bold uppercase tracking-widest text-amberHover">Guide 01 · Bridging &amp; Auctions</div>
-        <h3 class="text-2xl font-bold text-obsidian mt-1">5 Auction Lots Lenders Love — And Where They Hesitate</h3>
-        <p class="mt-2 text-sm text-ash leading-relaxed max-w-3xl">
-          Light refurbishments and probate properties with clear title move fastest because lenders can price the finished value immediately. Part-completed builds, unmortgageable flats, and land with outline planning require specialist underwriters who look beyond automated high-street tick-boxes.
-        </p>
-      </div>
-
-      <div class="service-card p-7">
-        <div class="text-xs font-bold uppercase tracking-widest text-amberHover">Guide 02 · Portfolio Landlords</div>
-        <h3 class="text-2xl font-bold text-obsidian mt-1">Why Interest Cover (ICR) Matters More Than the Headline Rate</h3>
-        <p class="mt-2 text-sm text-ash leading-relaxed max-w-3xl">
-          Lenders test your actual passing rent against a stressed notional interest rate—typically 125% to 145% cover depending on corporate or higher-rate tax status. Having current ASTs, 12-month rent statements, and valid EPCs ready before valuation protects your borrowing figure.
-        </p>
-      </div>
-
-      <div class="service-card p-7">
-        <div class="text-xs font-bold uppercase tracking-widest text-amberHover">Guide 03 · Commercial &amp; SME Finance</div>
-        <h3 class="text-2xl font-bold text-obsidian mt-1">Bridging the Working-Capital Gap Without Diluting Equity</h3>
-        <p class="mt-2 text-sm text-ash leading-relaxed max-w-3xl">
-          Established UK businesses with 30-to-90-day debtor cycles or capital equipment purchases can combine invoice discounting and hire-purchase asset finance to preserve cash reserves while expanding.
-        </p>
-      </div>
-    </section>
-  </div>
-
-  <!-- ===================================================================== -->
-  <!-- VIEW 5: ABOUT & COMPLIANCE PAGE                                       -->
-  <!-- ===================================================================== -->
-  <div id="view-about" class="hidden view-panel">
-    <section class="bg-obsidian text-white py-14 sm:py-20 border-b border-lineDark">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-xs uppercase tracking-[0.2em] text-amberGold font-bold">About &amp; Governance</div>
-        <h1 class="font-display-serif text-4xl sm:text-6xl text-white mt-2">BridgFunder London</h1>
-        <p class="mt-4 text-slate-300 text-base max-w-2xl leading-relaxed">
-          An independent commercial and property finance specialist based in London, combining hands-on financial and construction experience with whole-of-market lender access.
-        </p>
-      </div>
-    </section>
-
-    <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
-      <div class="lg:col-span-7 space-y-5 text-sm sm:text-base text-ash leading-relaxed">
-        <h2 class="font-display-serif text-3xl text-obsidian">Direct Accountability, Whole-of-Market Reach</h2>
-        <p>
-          Founded by Henry Romanenko, BridgFunder London was built to give UK property developers, landlords, and SME directors a single, commercially literate point of contact—from initial deal structuring through to legal completion.
-        </p>
-        <p>
-          By operating within the White Rose Finance Group network and holding active memberships with the <strong>NACFB</strong> (National Association of Commercial Finance Brokers) and <strong>FIBA</strong> (Financial Intermediary &amp; Broker Association), we maintain direct access to over 300 UK banks, challenger lenders, bridging houses, and specialist funds.
-        </p>
-        <div class="bg-white border border-lineLight rounded-2xl p-6 space-y-2 text-sm">
-          <div class="font-bold text-obsidian">Registered Correspondence &amp; Contact</div>
-          <div><strong>Principal:</strong> Mr Henrijs Romanenko (trading as BridgFunder London)</div>
-          <div><strong>Address:</strong> 80A Ruskin Avenue, London, DA16 3QQ</div>
-          <div><strong>Telephone:</strong> <a href="tel:+442035356406" class="text-obsidian hover:text-amberHover underline">+44 (0)20 3535 6406</a></div>
-          <div><strong>Email:</strong> <a href="mailto:contact@bridgfunderlondon.co.uk" class="text-obsidian hover:text-amberHover underline">contact@bridgfunderlondon.co.uk</a></div>
-        </div>
-      </div>
-
-      <div class="lg:col-span-5 space-y-5">
-        <div class="bg-white border border-lineLight rounded-2xl p-6 space-y-3 text-xs text-ash leading-relaxed">
-          <div class="text-sm font-bold text-obsidian">FCA Regulatory &amp; Commission Disclosure</div>
-          <p>
-            Sole Trader Mr Henrijs Romanenko, trading as <strong>BridgFunder London</strong> (FRN: <code>1051038</code>), is an Appointed Representative of <strong>White Rose Finance Group Limited</strong> (FRN: <code>630772</code>), who are directly authorised and regulated by the Financial Conduct Authority.
-          </p>
-          <p>
-            <strong>Commission Disclosure:</strong> We act as a credit broker, not a lender. If you take out finance we arrange, a lender or other party may pay commission in connection with your transaction. The amount and how it is calculated can vary by lender, product, and transaction. We may also charge you a separate broker fee. If a fee applies, we will tell you at the outset. In good time before you enter into a finance agreement, we will explain who pays and receives any commission, how it is calculated, and the amount in pounds where known.
-          </p>
-          <p class="font-semibold text-obsidian">
-            YOUR PROPERTY OR OTHER ASSETS OFFERED AS SECURITY MAY BE AT RISK IF YOU CANNOT KEEP UP WITH REPAYMENTS.
-          </p>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- ===================================================================== -->
-  <!-- MANDATORY REGULATORY & COMPLIANCE FOOTER (White Rose Finance Standard) -->
-  <!-- ===================================================================== -->
-  <footer class="bg-obsidian text-slate-300 border-t border-lineDark">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-10">
-
-      <!-- Top Footer Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8">
-        <div class="lg:col-span-4 space-y-3">
+        <div class="lg:col-span-5 space-y-4">
           <div class="flex items-center gap-3">
             <img
               src="https://raw.githubusercontent.com/henryromanenko-creator/site-assets/main/Logo.png"
               alt="BridgFunder London Logo"
-              class="bf-logo-img w-12 h-12 object-contain rounded-full shrink-0"
+              class="bf-logo-img w-12 h-12 object-contain rounded-full shrink-0 ring-1 ring-gold/40"
               onerror="handleLogoFallback(this)"
             />
-            <div class="text-xl font-bold text-white">BridgFunder <span class="font-normal text-slate-400">London</span></div>
+            <div>
+              <div class="font-editorial text-2xl font-bold text-white">BridgFunder <span class="italic font-normal text-slate-400">London</span></div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.18em] text-goldBright">NACFB · FIBA · FRN 1051038</div>
+            </div>
           </div>
-          <p class="text-xs text-slate-400 leading-relaxed max-w-sm">
-            Specialist commercial and unregulated property finance partner for UK developers, landlords, and trading SMEs.
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Founded by Henry Romanenko, BridgFunder London provides UK property developers, portfolio landlords, and SME directors with a single, commercially literate point of contact from initial structuring through to legal drawdown.
           </p>
-          <div class="flex items-center gap-2 pt-1 text-[11px] font-semibold text-amberGold">
-            <span>NACFB Member</span>
-            <span>•</span>
-            <span>FIBA Member</span>
-            <span>•</span>
-            <span>FRN 1051038</span>
-          </div>
-        </div>
-
-        <div class="lg:col-span-2 space-y-2 text-xs">
-          <div class="uppercase tracking-widest text-white font-bold mb-2">Quick Links</div>
-          <div><button type="button" onclick="navigateTo('home')" class="hover:text-amberGold">Home</button></div>
-          <div><button type="button" onclick="navigateTo('cases')" class="hover:text-amberGold">Case Studies</button></div>
-          <div><button type="button" onclick="navigateTo('guides')" class="hover:text-amberGold">SME Funding Guides</button></div>
-          <div><button type="button" onclick="navigateTo('about')" class="hover:text-amberGold">About &amp; Compliance</button></div>
-          <div><a href="form.html" class="hover:text-amberGold">Funding Enquiry Form</a></div>
         </div>
 
         <div class="lg:col-span-3 space-y-2 text-xs">
-          <div class="uppercase tracking-widest text-white font-bold mb-2">Core Services</div>
-          <div><button type="button" onclick="navigateTo('bridging')" class="hover:text-amberGold">Bridging Finance</button></div>
-          <div><button type="button" onclick="navigateTo('development')" class="hover:text-amberGold">Development Finance</button></div>
-          <div><button type="button" onclick="navigateTo('commercial')" class="hover:text-amberGold">Commercial Mortgages</button></div>
-          <div><button type="button" onclick="navigateTo('btl')" class="hover:text-amberGold">Buy-to-Let &amp; Portfolio</button></div>
-          <div><button type="button" onclick="navigateTo('asset')" class="hover:text-amberGold">Asset &amp; Invoice Finance</button></div>
-          <div><button type="button" onclick="navigateTo('refinance')" class="hover:text-amberGold">Bridge Refinance</button></div>
+          <div class="font-mono uppercase tracking-widest text-white font-bold mb-2">Navigation</div>
+          <div><a href="#top" class="hover:text-goldBright">Overview</a></div>
+          <div><a href="#facilities" class="hover:text-goldBright">Six Core Facilities</a></div>
+          <div><a href="#briefing" class="hover:text-goldBright">Direct vs Whole-of-Market</a></div>
+          <div><a href="#transactions" class="hover:text-goldBright">Representative Transactions</a></div>
+          <div><a href="./form.html" class="hover:text-goldBright">Standalone Enquiry Form</a></div>
         </div>
 
-        <div class="lg:col-span-3 space-y-2 text-xs">
-          <div class="uppercase tracking-widest text-white font-bold mb-2">Contact Us</div>
-          <div><a href="tel:+442035356406" class="text-white font-semibold hover:text-amberGold">+44 (0)20 3535 6406</a></div>
-          <div><a href="mailto:contact@bridgfunderlondon.co.uk" class="hover:text-amberGold">contact@bridgfunderlondon.co.uk</a></div>
+        <div class="lg:col-span-4 space-y-2 text-xs">
+          <div class="font-mono uppercase tracking-widest text-white font-bold mb-2">Registered Correspondence &amp; Desk</div>
+          <div class="text-slate-200 font-semibold">Mr Henrijs Romanenko (trading as BridgFunder London)</div>
+          <div><a href="tel:+442035356406" class="text-goldBright font-semibold hover:underline">+44 (0)20 3535 6406</a></div>
+          <div><a href="mailto:contact@bridgfunderlondon.co.uk" class="hover:text-goldBright">contact@bridgfunderlondon.co.uk</a></div>
           <div class="text-slate-400">80A Ruskin Avenue, London, DA16 3QQ</div>
         </div>
       </div>
 
       <!-- Full White Rose Finance Regulatory & Commission Disclosures -->
-      <div class="pt-8 border-t border-lineDark space-y-3 text-[11px] text-slate-400 leading-relaxed">
+      <div class="pt-8 border-t border-borderDark space-y-3 text-[11px] text-slate-400 leading-relaxed">
         <p>
           Sole Trader Mr Henrijs Romanenko, trading as <strong class="text-slate-200">BridgFunder London</strong> (FRN: 1051038) is an Appointed Representative of <strong class="text-slate-200">White Rose Finance Group Limited</strong> (FRN: 630772) who are directly authorised and regulated by the Financial Conduct Authority.
         </p>
@@ -1071,10 +1003,10 @@
         </p>
       </div>
 
-      <!-- Bottom Copyright & Legal Links -->
-      <div class="pt-4 border-t border-lineDark flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400">
+      <!-- Bottom Copyright & Legal Modals -->
+      <div class="pt-4 border-t border-borderDark flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400">
         <div>© 2026 BridgFunder London. All rights reserved.</div>
-        <div class="flex flex-wrap items-center gap-4">
+        <div class="flex flex-wrap items-center gap-5">
           <button type="button" onclick="openLegalModal('privacy')" class="hover:text-white">Privacy Policy</button>
           <button type="button" onclick="openLegalModal('terms')" class="hover:text-white">Terms of Service</button>
           <button type="button" onclick="openLegalModal('complaints')" class="hover:text-white">Complaints Procedure</button>
@@ -1083,150 +1015,251 @@
     </div>
   </footer>
 
-  <!-- ===================================================================== -->
-  <!-- FUNDING ENQUIRY MODAL (Connected to Google Apps Script)               -->
-  <!-- ===================================================================== -->
-  <div id="enquiryModal" class="hidden fixed inset-0 z-50 modal-overlay flex items-center justify-center p-4">
-    <div class="bg-white border border-lineLight rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
-      <button
-        type="button"
-        onclick="closeEnquiryModal()"
-        aria-label="Close modal"
-        class="absolute top-4 right-4 w-8 h-8 rounded-lg border border-lineLight flex items-center justify-center text-ash hover:text-obsidian"
-      >
-        ✕
-      </button>
-
-      <div class="flex items-center gap-2.5 pr-10">
-        <img src="https://raw.githubusercontent.com/henryromanenko-creator/site-assets/main/Logo.png" alt="" aria-hidden="true" class="w-9 h-9 object-contain rounded-full shrink-0" />
-        <div class="text-xs uppercase tracking-[0.18em] text-amberHover font-bold">BridgFunder London</div>
-      </div>
-      <h3 class="font-display-serif text-3xl text-obsidian mt-2">Start Funding Enquiry</h3>
-      <p class="mt-1 text-xs text-ash">
-        No upfront assessment fee. Your enquiry goes straight to our desk and you'll receive a confirmation email with your reference.
-      </p>
-
-      <form name="bridgfunder-enquiry" onsubmit="handleFundingEnquiry(event)" class="mt-5 space-y-3.5" novalidate>
-        <div class="bf-hp" aria-hidden="true">
-          <label for="fBotField">Leave this field empty</label>
-          <input id="fBotField" name="bot-field" type="text" tabindex="-1" autocomplete="off" />
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label for="fName" class="block text-xs font-semibold text-obsidian mb-1">Full Name *</label>
-            <input id="fName" name="name" type="text" required placeholder="Your full name" class="w-full px-3.5 py-2.5 rounded-xl border border-lineLight text-sm focus:outline-none focus:border-amberGold" />
-          </div>
-          <div>
-            <label for="fPhone" class="block text-xs font-semibold text-obsidian mb-1">Phone Number *</label>
-            <input id="fPhone" name="phone" type="tel" required placeholder="+44 7..." class="w-full px-3.5 py-2.5 rounded-xl border border-lineLight text-sm focus:outline-none focus:border-amberGold" />
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label for="fEmail" class="block text-xs font-semibold text-obsidian mb-1">Business Email *</label>
-            <input id="fEmail" name="email" type="email" required placeholder="name@company.co.uk" class="w-full px-3.5 py-2.5 rounded-xl border border-lineLight text-sm focus:outline-none focus:border-amberGold" />
-          </div>
-          <div>
-            <label for="fLoan" class="block text-xs font-semibold text-obsidian mb-1">Estimated Loan Amount</label>
-            <input id="fLoan" name="loan_amount" type="text" placeholder="e.g. £450,000" class="w-full px-3.5 py-2.5 rounded-xl border border-lineLight text-sm focus:outline-none focus:border-amberGold" />
-          </div>
-        </div>
-
-        <div>
-          <label for="fFacility" class="block text-xs font-semibold text-obsidian mb-1">Facility Type</label>
-          <select id="fFacility" name="facility" class="w-full px-3.5 py-2.5 rounded-xl border border-lineLight text-sm bg-white focus:outline-none focus:border-amberGold">
-            <option value="Bridging Finance">Bridging Finance</option>
-            <option value="Development Finance">Development Finance</option>
-            <option value="Commercial Mortgages">Commercial Mortgages</option>
-            <option value="Buy-to-Let & Portfolio">Buy-to-Let &amp; Portfolio</option>
-            <option value="Asset & Invoice Finance">Asset &amp; Invoice Finance</option>
-            <option value="Bridge Refinance & Exit">Bridge Refinance &amp; Exit</option>
-            <option value="Initial Funding Assessment">General / Multiple Facilities</option>
-          </select>
-        </div>
-
-        <div>
-          <label for="fSummary" class="block text-xs font-semibold text-obsidian mb-1">Security Location, Timeline &amp; Exit Strategy *</label>
-          <textarea id="fSummary" name="summary" rows="3" required placeholder="Briefly outline the property/business, estimated value, target completion date, and exit..." class="w-full px-3.5 py-2.5 rounded-xl border border-lineLight text-sm focus:outline-none focus:border-amberGold"></textarea>
-        </div>
-
-        <div id="fStatus" class="hidden p-3.5 rounded-xl bg-cloud border border-amberGold/50 text-xs text-obsidian space-y-2" role="status" aria-live="polite"></div>
-
-        <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
-          <a href="form.html" class="text-[11px] font-semibold text-amberHover hover:underline">Open full-page form ↗</a>
-          <div class="flex items-center gap-3">
-            <button type="button" onclick="closeEnquiryModal()" class="px-4 py-2.5 rounded-xl border border-lineLight text-xs font-semibold text-ash hover:text-obsidian">Cancel</button>
-            <button type="submit" id="fSubmitBtn" class="px-6 py-2.5 rounded-xl bg-amberGold hover:bg-amberHover text-obsidian text-xs uppercase tracking-widest font-bold shadow-sm disabled:opacity-60">
-              Submit Enquiry
-            </button>
-          </div>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <!-- Legal / Briefing Modal -->
+  <!-- Legal Modal -->
   <div id="legalModal" class="hidden fixed inset-0 z-50 modal-overlay flex items-center justify-center p-4">
-    <div class="bg-white border border-lineLight rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative max-h-[85vh] overflow-y-auto">
-      <button type="button" onclick="closeLegalModal()" class="absolute top-4 right-4 w-8 h-8 rounded-lg border border-lineLight flex items-center justify-center text-ash hover:text-obsidian">✕</button>
-      <div id="legalTag" class="text-xs uppercase tracking-widest text-amberHover font-bold"></div>
-      <h3 id="legalTitle" class="font-display-serif text-3xl text-obsidian mt-1"></h3>
-      <div id="legalBody" class="mt-4 text-xs sm:text-sm text-ash leading-relaxed space-y-3"></div>
+    <div class="bg-white border border-borderWarm rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative max-h-[85vh] overflow-y-auto">
+      <button type="button" onclick="closeLegalModal()" aria-label="Close modal" class="absolute top-4 right-4 w-8 h-8 rounded-lg border border-borderWarm flex items-center justify-center text-stone hover:text-obsidian">✕</button>
+      <div id="legalTag" class="font-mono text-xs uppercase tracking-widest text-goldDark font-bold"></div>
+      <h3 id="legalTitle" class="font-editorial text-3xl font-bold text-obsidian mt-1"></h3>
+      <div id="legalBody" class="mt-4 text-xs sm:text-sm text-stone leading-relaxed space-y-3"></div>
     </div>
   </div>
 
   <script>
     // =========================================================================
-    // GOOGLE APPS SCRIPT BACKEND URL
+    // LIVE GOOGLE APPS SCRIPT ENDPOINT
     // =========================================================================
     const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxaO0SwKvrAq4gWEihEMqwqnevBZWL3on4wO8kzTgMzzrCYxznc1Ff1zJqhPBufQ-2Z/exec';
 
-    // Enquiry Modal
-    function openEnquiryModal(facility) {
-      const modal = document.getElementById('enquiryModal');
-      const select = document.getElementById('fFacility');
-      const status = document.getElementById('fStatus');
-      if (status) {
-        status.classList.add('hidden');
-        status.textContent = '';
+    // =========================================================================
+    // SIX CORE FACILITIES DATA (Interactive Single-Page Switcher)
+    // =========================================================================
+    const FACILITIES = {
+      bridging: {
+        badge: '01 / Short-Term Property Finance',
+        title: 'Bridging Finance',
+        lead: 'Fast, flexible short-term loans secured against residential, semi-commercial, or commercial property when high-street mortgage timelines are too slow.',
+        useCases: [
+          { title: 'Auction Purchases', desc: 'Meet strict 14-to-28-day auction completion deadlines with pre-agreed heads of terms.' },
+          { title: 'Chain-Breaking & Acquisition', desc: 'Acquire time-sensitive stock before an existing asset completes its sale or refinance.' },
+          { title: 'Light & Heavy Refurbishment', desc: 'Fund structural works, conversions, and value-add improvements prior to term refinance.' },
+          { title: 'Unmortgageable Assets', desc: 'Short leases, properties lacking kitchens/bathrooms, or assets awaiting planning uplift.' }
+        ],
+        checklist: [
+          'Property address, current market value, and purchase price',
+          'Schedule of works and build budget (if refurbishment is included)',
+          'Clear exit strategy (sale, term BTL/commercial mortgage, or development facility)',
+          'Company/SPV details and basic asset & liability profile'
+        ],
+        specs: [
+          ['Typical Loan Size', '£50,000 – £25,000,000+'],
+          ['Indicative Max LTV', 'Up to 75% LTV (higher with extra security)'],
+          ['Typical Term', '1 – 24 Months (serviced or retained)'],
+          ['Target Completion', 'From 10 working days on clean cases']
+        ]
+      },
+      development: {
+        badge: '02 / Ground-Up & Heavy Conversion',
+        title: 'Development Finance',
+        lead: 'Structured construction funding with staged drawdowns for experienced and first-time developers building residential or mixed-use schemes.',
+        useCases: [
+          { title: 'Ground-Up Residential', desc: 'New-build houses, apartment blocks, and multi-unit regional developments.' },
+          { title: 'Permitted Development & Conversion', desc: 'Office-to-residential, commercial conversions, and airspace schemes.' },
+          { title: 'Part-Completed Builds', desc: 'Step-in funding to finish stalled projects and realise completed GDV.' },
+          { title: 'Development Exit Finance', desc: 'Replace expensive development debt once practical completion is reached while units sell.' }
+        ],
+        checklist: [
+          'Planning permission decision notice and approved drawings',
+          'Detailed build cost schedule, professional team CVs, and build programme',
+          'Comparable sales evidence supporting Gross Development Value (GDV)',
+          'Summary of developer/contractor track record'
+        ],
+        specs: [
+          ['Loan-to-GDV', 'Up to 65% – 70% LTGDV'],
+          ['Build Cost Funding', 'Up to 100% via QS drawdowns'],
+          ['Typical Term', '6 – 36 Months'],
+          ['Security', '1st Legal Charge + Corporate Guarantees']
+        ]
+      },
+      commercial: {
+        badge: '03 / Trading Premises & Commercial Assets',
+        title: 'Commercial Mortgages',
+        lead: 'Long-term debt facilities for UK businesses acquiring their own trading premises and investors purchasing income-producing commercial assets.',
+        useCases: [
+          { title: 'Owner-Occupier Premises', desc: 'Warehouses, workshops, offices, healthcare practices, and hospitality venues.' },
+          { title: 'Commercial Investment', desc: 'Multi-let industrial estates, retail parades, and single-tenant FRI leases.' },
+          { title: 'Semi-Commercial Mixed Use', desc: 'Ground-floor retail/office with residential flats above.' },
+          { title: 'SIPP / SSAS Pension Lending', desc: 'Commercial property acquisitions structured via pension wrappers.' }
+        ],
+        checklist: [
+          'Last 2–3 years filed company accounts (for owner-occupiers)',
+          'Occupational lease schedule, tenant covenants, and passing rent (for investments)',
+          'Property details, tenure (freehold/long leasehold), and EPC rating',
+          'Recent business bank statements'
+        ],
+        specs: [
+          ['Indicative Max LTV', 'Up to 70% – 75% LTV'],
+          ['Amortisation Terms', '3 – 25 Years (interest-only options)'],
+          ['Rate Structures', '2, 3, 5-year fixed or Base Rate trackers'],
+          ['Minimum Loan', 'From £100,000']
+        ]
+      },
+      btl: {
+        badge: '04 / Landlords, SPVs & Multi-Unit Blocks',
+        title: 'Buy-to-Let & Portfolio',
+        lead: 'Specialist mortgage structuring for Limited Company SPVs, multi-unit freehold blocks (MUFBs), licensed HMOs, and portfolio restructures.',
+        useCases: [
+          { title: 'Limited Company SPV BTL', desc: 'Tax-efficient corporate SPV structures for single lets and multi-property portfolios.' },
+          { title: 'HMOs & Multi-Unit Blocks', desc: 'Small and large HMOs, student lets, and entire freehold blocks on one title.' },
+          { title: 'Portfolio Refinance & Capital Raise', desc: 'Release equity across an existing portfolio to fund further acquisitions.' },
+          { title: 'Ex-Pat & Foreign National Landlords', desc: 'Specialist underwriting for overseas-based UK property investors.' }
+        ],
+        checklist: [
+          'Full property portfolio schedule (addresses, values, existing debt, passing rent)',
+          'Current Assured Shorthold Tenancies (ASTs) and EPC certificates',
+          'SPV company registration and director/shareholder details',
+          'Personal tax band & income summary for ICR stress-testing'
+        ],
+        specs: [
+          ['Indicative Max LTV', 'Up to 75% – 80% LTV'],
+          ['Interest Cover Ratio', '125% (SPV) to 145% (Higher Rate)'],
+          ['Portfolio Size', 'Single asset up to 50+ properties'],
+          ['Product Options', '2-yr & 5-yr fixed, tracker & green EPC']
+        ]
+      },
+      asset: {
+        badge: '05 / SME Equipment & Working Capital',
+        title: 'Asset & Invoice Finance',
+        lead: 'Preserve working capital and fund operational growth across UK trading businesses through equipment leasing, invoice facilities, and commercial loans.',
+        useCases: [
+          { title: 'Hire Purchase & Finance Lease', desc: 'Acquire commercial vehicles, yellow plant, CNC machinery, and IT infrastructure.' },
+          { title: 'Invoice Discounting & Factoring', desc: 'Unlock up to 90% of approved B2B invoices within 24 hours of issue.' },
+          { title: 'Asset Refinance', desc: 'Release equity tied up in unencumbered business machinery and fleet.' },
+          { title: 'Unsecured Working Capital', desc: 'Short-to-medium term cash-flow facilities for VAT, stock, or contract mobilisation.' }
+        ],
+        checklist: [
+          'Last 6 months business bank statements',
+          'Latest filed accounts and aged debtor/creditor ledger (for invoice finance)',
+          'Supplier pro-forma invoice for equipment being acquired',
+          'Companies House details for the trading entity'
+        ],
+        specs: [
+          ['Invoice Advance', 'Up to 90% of invoice value'],
+          ['Asset Finance Terms', '1 – 7 Years'],
+          ['Decision Speed', '24 – 72 hours on clean facilities'],
+          ['Eligibility', 'UK-registered trading Ltds & LLPs']
+        ]
+      },
+      refinance: {
+        badge: '06 / Term Transitions & Development Exits',
+        title: 'Bridge Refinance & Exit',
+        lead: 'Structured exit solutions to repay maturing bridging or development facilities—protecting you from default interest rates and forced sales.',
+        useCases: [
+          { title: 'Bridge-to-Term Refinance', desc: 'Move refurbished residential or commercial assets onto long-term fixed mortgages.' },
+          { title: 'Development Exit Bridging', desc: 'Lower your interest rate once practical completion is signed off while units sell.' },
+          { title: 'Sub-Charge & Maturing Loan Switch', desc: 'Refinance short-term lenders where the original 12-month facility window is closing.' },
+          { title: 'Equity Release Restructure', desc: 'Re-leverage completed value uplift into your next acquisition.' }
+        ],
+        checklist: [
+          'Existing lender redemption statement and facility expiry date',
+          'Building control sign-off / practical completion certificate (where works occurred)',
+          'Updated tenancy agreements or agent sales valuation',
+          'Full pack ready 6–8 weeks prior to existing loan maturity'
+        ],
+        specs: [
+          ['Recommended Lead Time', '6 – 8 weeks before loan expiry'],
+          ['Indicative Max LTV', 'Up to 75% of completed market value'],
+          ['Exit Routes', 'Term BTL, Commercial or Dev Exit Bridge'],
+          ['Lender Panel', '300+ specialist & challenger banks']
+        ]
       }
-      if (select && facility) {
-        for (let i = 0; i < select.options.length; i++) {
-          if (select.options[i].value === facility) {
-            select.selectedIndex = i;
-            break;
-          }
-        }
-      }
-      if (modal) modal.classList.remove('hidden');
-    }
-
-    function closeEnquiryModal() {
-      const modal = document.getElementById('enquiryModal');
-      if (modal) modal.classList.add('hidden');
-    }
+    };
 
     function escapeHtml(value) {
       return String(value == null ? '' : value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     }
 
+    function selectFacility(key) {
+      const data = FACILITIES[key] || FACILITIES.bridging;
+
+      document.querySelectorAll('#facilityTabs .facility-tab').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === key);
+      });
+
+      document.getElementById('facBadge').textContent = data.badge;
+      document.getElementById('facTitle').textContent = data.title;
+      document.getElementById('facLead').textContent = data.lead;
+
+      document.getElementById('facUseCases').innerHTML = data.useCases.map(u => `
+        <div class="rounded-xl border border-borderWarm bg-alabaster/50 p-4">
+          <div class="text-sm font-bold text-obsidian">${escapeHtml(u.title)}</div>
+          <p class="mt-1 text-xs text-stone leading-relaxed">${escapeHtml(u.desc)}</p>
+        </div>
+      `).join('');
+
+      document.getElementById('facChecklist').innerHTML = data.checklist.map(item => `
+        <li class="flex items-start gap-2">
+          <span class="text-goldDark font-bold">✓</span>
+          <span>${escapeHtml(item)}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('facSpecs').innerHTML = data.specs.map(([k, v]) => `
+        <div class="py-3 flex justify-between gap-4">
+          <dt class="text-slate-400">${escapeHtml(k)}</dt>
+          <dd class="font-semibold text-white text-right">${escapeHtml(v)}</dd>
+        </div>
+      `).join('');
+
+      const enquireBtn = document.getElementById('facEnquireBtn');
+      enquireBtn.textContent = 'Enquire About ' + data.title;
+      enquireBtn.onclick = function() {
+        presetFacility(data.title);
+      };
+    }
+
+    function presetFacility(facilityName) {
+      const select = document.getElementById('fFacility');
+      if (!select || !facilityName) return;
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === facilityName) {
+          select.selectedIndex = i;
+          return;
+        }
+      }
+      select.value = 'General Funding Enquiry';
+    }
+
+    function toggleMobileDrawer() {
+      const drawer = document.getElementById('mobileDrawer');
+      if (drawer) drawer.classList.toggle('hidden');
+    }
+
+    function playBriefingVideo() {
+      const wrap = document.getElementById('briefingVideo');
+      if (!wrap || wrap.querySelector('iframe')) return;
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/wciT16gyKOs?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      iframe.title = 'Broker vs Direct Lender – The Truth About Property Finance';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.allowFullscreen = true;
+      iframe.className = 'absolute inset-0 w-full h-full border-0';
+      wrap.innerHTML = '';
+      wrap.appendChild(iframe);
+    }
+
     function showEnquiryStatus(htmlContent, isError) {
       const status = document.getElementById('fStatus');
       status.innerHTML = htmlContent;
-      status.classList.toggle('border-red-300', !!isError);
-      status.classList.toggle('bg-red-50', !!isError);
-      status.classList.toggle('border-amberGold/50', !isError);
-      status.classList.toggle('bg-cloud', !isError);
+      status.className = isError
+        ? 'p-4 rounded-xl border border-red-300 bg-red-50 text-xs text-obsidian space-y-1.5'
+        : 'p-4 rounded-xl border border-gold/60 bg-alabaster text-xs text-obsidian space-y-1.5';
       status.classList.remove('hidden');
       status.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
     async function postToAppsScript(payload) {
-      if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes('PASTE_YOUR_GOOGLE_APPS_SCRIPT')) {
-        throw new Error('The enquiry form endpoint is not configured yet. Please call +44 (0)20 3535 6406 or email contact@bridgfunderlondon.co.uk.');
-      }
       const res = await fetch(APPS_SCRIPT_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
@@ -1258,11 +1291,13 @@
         const data = await postToAppsScript({
           type: 'enquiry',
           name: raw.name || '',
-          phone: raw.phone || '',
+          company: raw.company || '',
           email: email,
+          phone: raw.phone || '',
+          facility: raw.facility || 'General Funding Enquiry',
           loan_amount: raw.loan_amount || '',
-          facility: raw.facility || 'Initial Funding Assessment',
           summary: raw.summary || '',
+          consent: raw.consent ? 'Yes' : 'No',
           bot_field: raw['bot-field'] || '',
           sourcePage: window.location.href
         });
@@ -1270,15 +1305,15 @@
         const ref = data.reference ? ` Your reference is <strong>${escapeHtml(data.reference)}</strong>.` : '';
         showEnquiryStatus(`
           <div class="font-bold text-obsidian">✓ Thank you, your enquiry has been received.</div>
-          <p class="text-ash">Our desk has been notified and will be in touch shortly.${ref}</p>
-          <p class="text-ash">A confirmation email is on its way to <strong>${escapeHtml(email)}</strong>. For anything urgent, call <a href="tel:+442035356406" class="font-semibold text-obsidian">+44 (0)20 3535 6406</a>.</p>
-        `);
+          <p class="text-stone">Our desk has been notified and will be in touch shortly.${ref}</p>
+          <p class="text-stone">A confirmation email is on its way to <strong>${escapeHtml(email)}</strong>. For anything urgent, call <a href="tel:+442035356406" class="font-semibold text-obsidian">+44 (0)20 3535 6406</a>.</p>
+        `, false);
         form.reset();
       } catch (err) {
         showEnquiryStatus(`
           <div class="font-bold text-red-700">Your enquiry wasn't sent</div>
-          <p class="text-ash">${escapeHtml(err && err.message ? err.message : 'Please try again.')}</p>
-          <p class="text-ash">You can also call <a href="tel:+442035356406" class="font-semibold text-obsidian">+44 (0)20 3535 6406</a> or email <a href="mailto:contact@bridgfunderlondon.co.uk" class="font-semibold text-obsidian">contact@bridgfunderlondon.co.uk</a>.</p>
+          <p class="text-stone">${escapeHtml(err && err.message ? err.message : 'Please try again.')}</p>
+          <p class="text-stone">You can also call <a href="tel:+442035356406" class="font-semibold text-obsidian">+44 (0)20 3535 6406</a> or email <a href="mailto:contact@bridgfunderlondon.co.uk" class="font-semibold text-obsidian">contact@bridgfunderlondon.co.uk</a>.</p>
         `, true);
       } finally {
         submitBtn.disabled = false;
@@ -1306,7 +1341,7 @@
           sourcePage: window.location.href
         });
 
-        status.className = 'text-xs text-amberGold font-medium';
+        status.className = 'text-xs text-goldBright font-medium';
         status.textContent = data.status === 'already_subscribed'
           ? "You're already subscribed to Market Notes. Thank you!"
           : "You're subscribed. A welcome email is on its way to your inbox.";
@@ -1320,17 +1355,6 @@
         btn.disabled = false;
         btn.textContent = label;
       }
-    }
-
-    // Briefing & Legal Modals
-    function openBriefingModal() {
-      document.getElementById('legalTag').textContent = 'Whole-of-Market Briefing';
-      document.getElementById('legalTitle').textContent = 'Broker vs Direct Lender';
-      document.getElementById('legalBody').innerHTML = `
-        <p>Approaching a single bank directly restricts you to one set of credit criteria, one valuation panel, and one appetite threshold. If a deal falls outside their policy—such as a short lease, commercial element, or tight auction deadline—you lose weeks before discovering it.</p>
-        <p>Working with BridgFunder London gives you structured access across 300+ UK lenders. We package your transaction upfront, match it to underwriters who actively lend on your asset type, and disclose all fees and commission arrangements transparently before you commit.</p>
-      `;
-      document.getElementById('legalModal').classList.remove('hidden');
     }
 
     function openLegalModal(type) {
@@ -1361,6 +1385,11 @@
     function closeLegalModal() {
       document.getElementById('legalModal').classList.add('hidden');
     }
+
+    // Initialise first facility tab on page load
+    document.addEventListener('DOMContentLoaded', () => {
+      selectFacility('bridging');
+    });
   </script>
 </body>
 </html>
