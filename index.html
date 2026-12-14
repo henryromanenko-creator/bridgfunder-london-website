@@ -1029,7 +1029,8 @@
     // =========================================================================
     // LIVE GOOGLE APPS SCRIPT ENDPOINT
     // =========================================================================
-    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxaO0SwKvrAq4gWEihEMqwqnevBZWL3on4wO8kzTgMzzrCYxznc1Ff1zJqhPBufQ-2Z/exec';
+    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxmVflsJeewHL1ZMKMDi54rwnejXLjekoHjnKDHHGfyDo_oilkdSLwYwRgmhWKL68Lj/exec';
+    const PAGE_LOADED_AT = Date.now();
 
     // =========================================================================
     // SIX CORE FACILITIES DATA (Interactive Single-Page Switcher)
@@ -1299,6 +1300,7 @@
           summary: raw.summary || '',
           consent: raw.consent ? 'Yes' : 'No',
           bot_field: raw['bot-field'] || '',
+          opened_at: PAGE_LOADED_AT,
           sourcePage: window.location.href
         });
 
@@ -1338,6 +1340,7 @@
           type: 'newsletter',
           email: raw.email || '',
           bot_field: raw['bot-field'] || '',
+          opened_at: PAGE_LOADED_AT,
           sourcePage: window.location.href
         });
 
