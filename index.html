@@ -84,14 +84,14 @@
       if (!source) return;
       if (step === 0) {
         videoEl.dataset.videoStep = '1';
-        source.src = './hero-background.mp4';
+        source.src = './videos/hero-background.mp4';
         videoEl.load();
         videoEl.play().catch(function() {});
         return;
       }
       if (step === 1) {
         videoEl.dataset.videoStep = '2';
-        source.src = './videos/hero-background.mp4';
+        source.src = 'https://raw.githubusercontent.com/henryromanenko-creator/site-assets/main/hero-background.mp4';
         videoEl.load();
         videoEl.play().catch(function() {});
         return;
@@ -271,6 +271,7 @@
     <!-- Hero Section -->
     <section class="hero-surface text-white border-b border-borderNight">
       <video
+        id="heroVideo"
         class="hero-bg-video"
         autoplay
         muted
@@ -278,10 +279,20 @@
         playsinline
         preload="auto"
         poster="./hero-poster.jpeg"
-        onerror="handleVideoError(this)"
       >
-        <source src="https://raw.githubusercontent.com/henryromanenko-creator/site-assets/main/hero-background.mp4" type="video/mp4" />
+        <source src="./hero-background.mp4" type="video/mp4" onerror="handleVideoError(document.getElementById('heroVideo'))" />
       </video>
+      <script>
+        (function() {
+          var v = document.getElementById('heroVideo');
+          var s = v && v.querySelector('source');
+          if (v && s) {
+            s.addEventListener('error', function() { window.handleVideoError(v); });
+            v.addEventListener('error', function() { window.handleVideoError(v); });
+            v.play().catch(function() {});
+          }
+        })();
+      </script>
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="hero-grid-overlay" aria-hidden="true"></div>
 
