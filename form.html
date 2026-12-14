@@ -275,7 +275,8 @@
     // =========================================================================
     // GOOGLE APPS SCRIPT BACKEND URL
     // =========================================================================
-    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxaO0SwKvrAq4gWEihEMqwqnevBZWL3on4wO8kzTgMzzrCYxznc1Ff1zJqhPBufQ-2Z/exec';
+    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxmVflsJeewHL1ZMKMDi54rwnejXLjekoHjnKDHHGfyDo_oilkdSLwYwRgmhWKL68Lj/exec';
+    const FORM_LOADED_AT = Date.now();
 
     function escapeHtml(value) {
       return String(value == null ? '' : value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -326,6 +327,7 @@
             summary: raw.summary || '',
             consent: raw.consent ? 'Yes' : 'No',
             bot_field: raw.bot_field || '',
+            opened_at: FORM_LOADED_AT,
             sourcePage: window.location.href
           })
         });
